@@ -15,9 +15,11 @@ import logging
 import pandas as pd
 from flask import Flask, jsonify, render_template, request
 
+import config
 import storage
 import cleaner
 from analysis import analyzer, trend_model
+from scrapers import seed_generator
 
 logger = logging.getLogger(__name__)
 
@@ -27,8 +29,24 @@ app = Flask(__name__)
 _CACHE: dict[str, pd.DataFrame] = {}
 
 
+def _ensure_data():
+    """
+    Baza bo'sh bo'lsa, avtomatik seed qiladi.
+
+    Bu deploy (Render/Railway) uchun muhim: bepul tarifda fayl tizimi
+    vaqtinchalik va konsol yo'q, shuning uchun dashboard o'zini-o'zi
+    to'ldira olishi kerak. Real ishda main.py scraping bilan to'ldiradi.
+    """
+    store = storage.JobStore()
+    if store.count() == 0:
+        logger.info("Baza bo'sh — namunaviy ma'lumot bilan to'ldirilmoqda...")
+        store.save_many(seed_generator.generate(config.TARGET_MIN_RECORDS + 100))
+    store.close()
+
+
 def get_df() -> pd.DataFrame:
     if "df" not in _CACHE:
+        _ensure_data()
         store = storage.JobStore()
         raw = pd.DataFrame(store.fetch_all())
         store.close()
