@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UzJobMarket — Mehnat bozori tahlili</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <style>
+    :root{
+      --bg:#0f1620; --panel:#17212e; --panel-2:#1d2a3a;
+      --ink:#e8eef5; --muted:#8aa0b6; --line:#26384b;
+      --primary:#3b9ae1; --accent:#22c55e; --warn:#f59e0b;
+      --radius:14px; --gap:18px;
+      font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);line-height:1.5;padding:24px;
+         max-width:1280px;margin:0 auto}
+    header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;
+           gap:16px;margin-bottom:24px;border-bottom:1px solid var(--line);padding-bottom:18px}
+    h1{font-size:26px;font-weight:800;letter-spacing:-.02em}
+    h1 span{color:var(--primary)}
+    .sub{color:var(--muted);font-size:14px;margin-top:4px}
+    .filters{display:flex;gap:10px;flex-wrap:wrap}
+    select{background:var(--panel-2);color:var(--ink);border:1px solid var(--line);
+           border-radius:10px;padding:9px 12px;font-size:14px;cursor:pointer}
+    select:focus{outline:2px solid var(--primary)}
+    .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+           gap:var(--gap);margin-bottom:var(--gap)}
+    .kpi{background:linear-gradient(145deg,var(--panel),var(--panel-2));
+         border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+    .kpi .label{color:var(--muted);font-size:12px;text-transform:uppercase;
+                letter-spacing:.08em}
+    .kpi .value{font-size:28px;font-weight:800;margin-top:6px}
+    .kpi .value small{font-size:14px;color:var(--muted);font-weight:500}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
+    .card{background:var(--panel);border:1px solid var(--line);
+          border-radius:var(--radius);padding:18px}
+    .card h3{font-size:15px;font-weight:700;margin-bottom:14px;
+             display:flex;align-items:center;gap:8px}
+    .card h3::before{content:"";width:8px;height:8px;border-radius:2px;
+                     background:var(--primary)}
+    .card.full{grid-column:1 / -1}
+    canvas{max-height:320px}
+    .trend-list{display:flex;flex-direction:column;gap:8px}
+    .trend-row{display:flex;justify-content:space-between;align-items:center;
+               padding:8px 12px;background:var(--panel-2);border-radius:8px;font-size:14px}
+    .tag{font-size:12px;padding:2px 9px;border-radius:20px;font-weight:600}
+    .tag.up{background:rgba(34,197,94,.15);color:var(--accent)}
+    .tag.flat{background:rgba(138,160,182,.15);color:var(--muted)}
+    footer{color:var(--muted);font-size:12px;margin-top:28px;text-align:center;
+           border-top:1px solid var(--line);padding-top:16px}
+    @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Uz<span>JobMarket</span> Intelligence</h1>
+      <div class="sub">O'zbekiston mehnat bozori — jonli tahlil paneli</div>
+    </div>
+    <div class="filters">
+      <select id="cityFilter"><option value="all">Barcha shaharlar</option></select>
+      <select id="catFilter"><option value="all">Barcha kategoriyalar</option></select>
+    </div>
+  </header>
+
+  <section class="strip" id="kpiStrip"></section>
+
+  <section class="grid">
+    <div class="card"><h3>Top 10 ko'nikma</h3><canvas id="skillsChart"></canvas></div>
+    <div class="card"><h3>Shaharlar bo'yicha ish o'rinlari</h3><canvas id="cityChart"></canvas></div>
+    <div class="card"><h3>Kategoriyalar ulushi</h3><canvas id="catChart"></canvas></div>
+    <div class="card"><h3>Kategoriya bo'yicha o'rtacha maosh (mln so'm)</h3><canvas id="salaryChart"></canvas></div>
+    <div class="card full"><h3>Trend bashorati (ML) — o'suvchi ko'nikmalar</h3>
+      <div class="trend-list" id="trendList"></div></div>
+  </section>
+
+  <footer>UzJobMarket Intelligence · Ma'lumot manbalari: HH.uz API, OLX.uz · Maoshlar UZS ga keltirilgan</footer>
+
+<script>
+const C={primary:'#3b9ae1',accent:'#22c55e',warn:'#f59e0b',ink:'#e8eef5',muted:'#8aa0b6',
+  palette:['#3b9ae1','#22c55e','#f59e0b','#a855f7','#ef4444','#14b8a6','#eab308','#ec4899']};
+Chart.defaults.color=C.muted; Chart.defaults.borderColor='#26384b'; Chart.defaults.font.family='Inter';
+let charts={};
+
+function q(){const c=document.getElementById('cityFilter').value,
+  k=document.getElementById('catFilter').value;
+  return `?city=${encodeURIComponent(c)}&category=${encodeURIComponent(k)}`;}
+
+async function get(p){const r=await fetch('/api'+p+q());return r.json();}
+
+function fmt(n){return new Intl.NumberFormat('uz').format(Math.round(n));}
+
+function destroy(id){if(charts[id]){charts[id].destroy();}}
+
+async function loadKPI(){
+  const s=await get('/stats');
+  const sal=s.salary||{};
+  const strip=document.getElementById('kpiStrip');
+  strip.innerHTML=`
+    <div class="kpi"><div class="label">Jami e'lonlar</div><div class="value">${fmt(s.total)}</div></div>
+    <div class="kpi"><div class="label">O'rtacha maosh</div><div class="value">${sal.mean?fmt(sal.mean/1e6):'—'}<small> mln so'm</small></div></div>
+    <div class="kpi"><div class="label">Mediana maosh</div><div class="value">${sal.median?fmt(sal.median/1e6):'—'}<small> mln so'm</small></div></div>
+    <div class="kpi"><div class="label">Maoshli e'lonlar</div><div class="value">${sal.with_salary_pct??'—'}<small>%</small></div></div>`;
+  // Filtr ro'yxatlarini birinchi yuklashda to'ldirish
+  if(document.getElementById('cityFilter').options.length<=1){
+    s.cities.forEach(c=>add('cityFilter',c));
+    s.categories.forEach(c=>add('catFilter',c));
+  }
+}
+function add(id,v){const o=document.createElement('option');o.value=v;o.textContent=v;
+  document.getElementById(id).appendChild(o);}
+
+async function loadSkills(){
+  const d=await get('/skills');destroy('skills');
+  charts.skills=new Chart(skillsChart,{type:'bar',
+    data:{labels:d.map(x=>x.skill),datasets:[{data:d.map(x=>x.count),backgroundColor:C.primary,borderRadius:5}]},
+    options:{indexAxis:'y',plugins:{legend:{display:false}},scales:{x:{grid:{color:'#26384b'}},y:{grid:{display:false}}}}});
+}
+async function loadCity(){
+  const d=await get('/cities');destroy('city');
+  charts.city=new Chart(cityChart,{type:'bar',
+    data:{labels:d.map(x=>x.city),datasets:[{data:d.map(x=>x.count),backgroundColor:C.accent,borderRadius:5}]},
+    options:{plugins:{legend:{display:false}},scales:{x:{grid:{display:false}},y:{grid:{color:'#26384b'}}}}});
+}
+async function loadCat(){
+  const d=await get('/categories');destroy('cat');
+  charts.cat=new Chart(catChart,{type:'doughnut',
+    data:{labels:d.map(x=>x.category),datasets:[{data:d.map(x=>x.count),backgroundColor:C.palette,borderWidth:2,borderColor:'#17212e'}]},
+    options:{plugins:{legend:{position:'right',labels:{boxWidth:12,font:{size:11}}}}}});
+}
+async function loadSalary(){
+  const d=await get('/salary_by_category');destroy('salary');
+  charts.salary=new Chart(salaryChart,{type:'bar',
+    data:{labels:d.map(x=>x.category),datasets:[{data:d.map(x=>x.mean_mln),backgroundColor:C.warn,borderRadius:5}]},
+    options:{indexAxis:'y',plugins:{legend:{display:false}},scales:{x:{grid:{color:'#26384b'}},y:{grid:{display:false}}}}});
+}
+async function loadTrends(){
+  const d=await get('/trends');const el=document.getElementById('trendList');
+  el.innerHTML=d.map(t=>`<div class="trend-row"><span>${t.skill}</span>
+    <span class="tag ${t.direction==="o'sish"?'up':'flat'}">${t.direction} · ${t.slope}</span></div>`).join('')
+    ||'<div class="trend-row">Trend ma\'lumoti yetarli emas</div>';
+}
+
+async function refresh(){await loadKPI();loadSkills();loadCity();loadCat();loadSalary();loadTrends();}
+document.getElementById('cityFilter').onchange=refresh;
+document.getElementById('catFilter').onchange=refresh;
+refresh();
+</script>
+</body>
+</html>

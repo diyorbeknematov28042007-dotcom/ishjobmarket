@@ -1,0 +1,601 @@
+﻿source,title,company,city_norm,category_norm,salary_min_uzs,salary_max_uzs,salary_avg_uzs,currency,skills,url,published_at
+seed,Mobile Developer,Click,Andijon,IT / Dasturlash,,,,USD,"Swift,Kotlin,Flutter",https://example.uz/job/0,2025-06-01T10:00:00
+seed,O'qituvchi (IT),UZTELECOM,Toshkent,Ta'lim,,,,USD,"English,Communication,Python",https://example.uz/job/1,2025-06-01T10:00:00
+seed,UI/UX Designer,Workly,Toshkent,Dizayn,,,,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/2,2025-06-01T10:00:00
+seed,Graphic Designer,Najot Ta'lim,Toshkent,Dizayn,6578000.0,14041500.0,10309750.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/3,2025-06-01T10:00:00
+seed,Mobile Developer,Uzum Tech,Namangan,IT / Dasturlash,23225400.0,26198150.0,24711775.0,USD,"Git,Flutter,Kotlin",https://example.uz/job/4,2025-06-01T10:00:00
+seed,Call Center Operator,UZTELECOM,Andijon,Mijozlar bilan ishlash,4870250.0,9867000.0,7368625.0,USD,"Russian,Communication,English",https://example.uz/job/5,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Anorbank,Qarshi,IT / Dasturlash,8930900.0,12650000.0,10790450.0,USD,"Laravel,MySQL,PHP",https://example.uz/job/6,2025-06-01T10:00:00
+seed,Call Center Operator,Anorbank,Toshkent,Mijozlar bilan ishlash,,,,USD,"Communication,Russian,English",https://example.uz/job/7,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Alif Tech,Toshkent,IT / Dasturlash,22896500.0,28614300.0,25755400.0,USD,"Laravel,REST API,PHP,Git,MySQL",https://example.uz/job/8,2025-06-01T10:00:00
+seed,UI/UX Designer,MyTaxi,Toshkent,Dizayn,15445650.0,18443700.0,16944675.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/9,2025-06-01T10:00:00
+seed,QA Engineer,Anorbank,Toshkent,IT / Dasturlash,16938350.0,19126800.0,18032575.0,USD,"Git,Python,REST API,SQL",https://example.uz/job/10,2025-06-01T10:00:00
+seed,DevOps Engineer,TBC Bank UZ,Toshkent,IT / Dasturlash,32067750.0,35673000.0,33870375.0,USD,"PostgreSQL,Python,Git",https://example.uz/job/11,2025-06-01T10:00:00
+seed,DevOps Engineer,MyTaxi,Toshkent,IT / Dasturlash,33256850.0,38380100.0,35818475.0,USD,"Git,Docker,PostgreSQL,Python,Kubernetes",https://example.uz/job/12,2025-06-01T10:00:00
+seed,Sales Manager,Alif Tech,Toshkent,Sotuv / Savdo,5275050.0,10954900.0,8114975.0,USD,"Excel,Russian,Communication,Sales",https://example.uz/job/13,2025-06-01T10:00:00
+seed,Graphic Designer,EPAM Uzbekistan,Andijon,Dizayn,,,,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/14,2025-06-01T10:00:00
+seed,Graphic Designer,UZTELECOM,Samarqand,Dizayn,10360350.0,15559500.0,12959925.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/15,2025-06-01T10:00:00
+seed,DevOps Engineer,PDP Academy,Toshkent,IT / Dasturlash,17178700.0,24452450.0,20815575.0,USD,"Kubernetes,Docker,Python,PostgreSQL",https://example.uz/job/16,2025-06-01T10:00:00
+seed,SMM Manager,EFFECT GROUP,Samarqand,Marketing,,,,USD,"SMM,Communication,Photoshop",https://example.uz/job/17,2025-06-01T10:00:00
+seed,Backend Developer (PHP),UZTELECOM,Farg'ona,IT / Dasturlash,22036300.0,26033700.0,24035000.0,USD,"Laravel,REST API,MySQL,Git,PHP",https://example.uz/job/18,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Hamkorbank,Toshkent,Ta'lim,7994800.0,11675950.0,9835375.0,USD,"English,Communication,Python",https://example.uz/job/19,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),TBC Bank UZ,Farg'ona,IT / Dasturlash,43123850.0,47968800.0,45546325.0,USD,"Project Management,Communication,Git,English",https://example.uz/job/20,2025-06-01T10:00:00
+seed,UI/UX Designer,Uzum Tech,Andijon,Dizayn,,,,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/21,2025-06-01T10:00:00
+seed,SEO Specialist,Payme,Toshkent,Marketing,7197850.0,11954250.0,9576050.0,USD,"Data Analysis,SEO,Google Ads",https://example.uz/job/22,2025-06-01T10:00:00
+seed,Project Manager,Ucell,Toshkent,IT / Dasturlash,,,,USD,"Excel,Communication,Project Management",https://example.uz/job/23,2025-06-01T10:00:00
+seed,Marketing Manager,Najot Ta'lim,Xiva,Marketing,,,,USD,"Project Management,SEO,SMM,Google Ads",https://example.uz/job/24,2025-06-01T10:00:00
+seed,Mobile Developer,Anorbank,Toshkent,IT / Dasturlash,18519600.0,20961050.0,19740325.0,USD,"Kotlin,REST API,Swift",https://example.uz/job/25,2025-06-01T10:00:00
+seed,Call Center Operator,Alif Tech,Toshkent,Mijozlar bilan ishlash,,,,USD,"Communication,Russian,English",https://example.uz/job/26,2025-06-01T10:00:00
+seed,Python Developer,Beeline,Toshkent,IT / Dasturlash,20050250.0,22694100.0,21372175.0,USD,"SQL,Django,Docker",https://example.uz/job/27,2025-06-01T10:00:00
+seed,Frontend Developer,IT Park Resident,Buxoro,IT / Dasturlash,26653550.0,30853350.0,28753450.0,USD,"Vue,JavaScript,Figma,React",https://example.uz/job/28,2025-06-01T10:00:00
+seed,Buxgalter,Uzum Tech,Samarqand,Buxgalteriya / Moliya,,,,USD,"1C,1C Accounting,Excel",https://example.uz/job/29,2025-06-01T10:00:00
+seed,O'qituvchi (IT),EFFECT GROUP,Farg'ona,Ta'lim,,,,USD,"English,Communication,Python",https://example.uz/job/30,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),MyTaxi,Namangan,IT / Dasturlash,16192000.0,21302600.0,18747300.0,USD,"Project Management,Git,Communication",https://example.uz/job/31,2025-06-01T10:00:00
+seed,UI/UX Designer,Workly,Samarqand,Dizayn,15913700.0,21429100.0,18671400.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/32,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),IT Park Resident,Termiz,IT / Dasturlash,19430400.0,25034350.0,22232375.0,USD,"Git,Project Management,English,Communication",https://example.uz/job/33,2025-06-01T10:00:00
+seed,Call Center Operator,MyTaxi,Toshkent,Mijozlar bilan ishlash,6173200.0,8083350.0,7128275.0,USD,"Communication,English,Russian",https://example.uz/job/34,2025-06-01T10:00:00
+seed,O'qituvchi (IT),TBC Bank UZ,Samarqand,Ta'lim,9500150.0,11207900.0,10354025.0,USD,"English,Communication,Python",https://example.uz/job/35,2025-06-01T10:00:00
+seed,Marketing Manager,Click,Buxoro,Marketing,14079450.0,21378500.0,17728975.0,USD,"SEO,Project Management,Google Ads,SMM",https://example.uz/job/36,2025-06-01T10:00:00
+seed,DevOps Engineer,Najot Ta'lim,Samarqand,IT / Dasturlash,22289300.0,28196850.0,25243075.0,USD,"Docker,PostgreSQL,Python,Git",https://example.uz/job/37,2025-06-01T10:00:00
+seed,QA Engineer,EPAM Uzbekistan,Buxoro,IT / Dasturlash,12219900.0,13763200.0,12991550.0,USD,"REST API,Git,SQL,Python",https://example.uz/job/38,2025-06-01T10:00:00
+seed,SEO Specialist,Ucell,Samarqand,Marketing,11562100.0,17393750.0,14477925.0,USD,"Data Analysis,Google Ads,SEO",https://example.uz/job/39,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Workly,Namangan,Ta'lim,9196550.0,12852400.0,11024475.0,USD,"Python,English,Communication",https://example.uz/job/40,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Uzum Tech,Toshkent,Ta'lim,9614000.0,16913050.0,13263525.0,USD,"Communication,Python,English",https://example.uz/job/41,2025-06-01T10:00:00
+seed,Marketing Manager,Billz,Toshkent,Marketing,16849800.0,24414500.0,20632150.0,USD,"SEO,Google Ads,SMM",https://example.uz/job/42,2025-06-01T10:00:00
+seed,DevOps Engineer,Najot Ta'lim,Toshkent,IT / Dasturlash,,,,USD,"Kubernetes,PostgreSQL,Git",https://example.uz/job/43,2025-06-01T10:00:00
+seed,Buxgalter,EFFECT GROUP,Toshkent,Buxgalteriya / Moliya,4288350.0,11106700.0,7697525.0,USD,"Excel,1C,1C Accounting",https://example.uz/job/44,2025-06-01T10:00:00
+seed,UI/UX Designer,EPAM Uzbekistan,Toshkent,Dizayn,10954900.0,13662000.0,12308450.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/45,2025-06-01T10:00:00
+seed,QA Engineer,Alif Tech,Toshkent,IT / Dasturlash,18253950.0,22099550.0,20176750.0,USD,"Python,Git,SQL,REST API",https://example.uz/job/46,2025-06-01T10:00:00
+seed,SEO Specialist,Click,Toshkent,Marketing,7855650.0,9361000.0,8608325.0,USD,"SEO,Google Ads,Data Analysis",https://example.uz/job/47,2025-06-01T10:00:00
+seed,Buxgalter,Beeline,Andijon,Buxgalteriya / Moliya,10410950.0,12422300.0,11416625.0,USD,"1C Accounting,Excel,1C",https://example.uz/job/48,2025-06-01T10:00:00
+seed,QA Engineer,Ucell,Toshkent,IT / Dasturlash,10157950.0,13775850.0,11966900.0,USD,"SQL,Python,Git,REST API",https://example.uz/job/49,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Najot Ta'lim,Toshkent,IT / Dasturlash,23592250.0,27501100.0,25546675.0,USD,"MySQL,REST API,Git,PHP,Laravel",https://example.uz/job/50,2025-06-01T10:00:00
+seed,Sales Manager,Workly,Toshkent,Sotuv / Savdo,6046700.0,11296450.0,8671575.0,USD,"Communication,Sales,Excel,Russian",https://example.uz/job/51,2025-06-01T10:00:00
+seed,SMM Manager,Najot Ta'lim,Toshkent,Marketing,11296450.0,16482950.0,13889700.0,USD,"SMM,Targeting,Photoshop,Communication",https://example.uz/job/52,2025-06-01T10:00:00
+seed,Call Center Operator,MyTaxi,Nukus,Mijozlar bilan ishlash,3617900.0,9145950.0,6381925.0,USD,"Russian,Communication,English",https://example.uz/job/53,2025-06-01T10:00:00
+seed,SMM Manager,Uzum Tech,Andijon,Marketing,5692500.0,7109300.0,6400900.0,USD,"SMM,Communication,Targeting,Photoshop",https://example.uz/job/54,2025-06-01T10:00:00
+seed,UI/UX Designer,Beeline,Samarqand,Dizayn,19961700.0,22479050.0,21220375.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/55,2025-06-01T10:00:00
+seed,Project Manager,Davr Bank,Toshkent,IT / Dasturlash,14522200.0,16925700.0,15723950.0,USD,"Communication,Project Management,English,Excel",https://example.uz/job/56,2025-06-01T10:00:00
+seed,Call Center Operator,Davr Bank,Namangan,Mijozlar bilan ishlash,5528050.0,11106700.0,8317375.0,USD,"English,Communication,Russian",https://example.uz/job/57,2025-06-01T10:00:00
+seed,O'qituvchi (IT),EFFECT GROUP,Toshkent,Ta'lim,8602000.0,15445650.0,12023825.0,USD,"Communication,English,Python",https://example.uz/job/58,2025-06-01T10:00:00
+seed,Call Center Operator,MyTaxi,Toshkent,Mijozlar bilan ishlash,4301000.0,8412250.0,6356625.0,USD,"Communication,Russian,English",https://example.uz/job/59,2025-06-01T10:00:00
+seed,SMM Manager,Payme,Jizzax,Marketing,4832300.0,6982800.0,5907550.0,USD,"Photoshop,Targeting,Communication",https://example.uz/job/60,2025-06-01T10:00:00
+seed,UI/UX Designer,Ucell,Andijon,Dizayn,,,,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/61,2025-06-01T10:00:00
+seed,SEO Specialist,Workly,Samarqand,Marketing,9462200.0,16584150.0,13023175.0,USD,"Google Ads,SEO,Data Analysis",https://example.uz/job/62,2025-06-01T10:00:00
+seed,Python Developer,Billz,Andijon,IT / Dasturlash,26615600.0,31409950.0,29012775.0,USD,"Git,SQL,Python,PostgreSQL,Django,Docker,REST API",https://example.uz/job/63,2025-06-01T10:00:00
+seed,UI/UX Designer,Beeline,Buxoro,Dizayn,15129400.0,18570200.0,16849800.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/64,2025-06-01T10:00:00
+seed,Data Analyst,Ucell,Farg'ona,Boshqa,,,,USD,"Python,SQL,Data Analysis,Power BI",https://example.uz/job/65,2025-06-01T10:00:00
+seed,DevOps Engineer,Najot Ta'lim,Toshkent,IT / Dasturlash,34939300.0,38316850.0,36628075.0,USD,"Kubernetes,Docker,PostgreSQL,Python",https://example.uz/job/66,2025-06-01T10:00:00
+seed,Sales Manager,Alif Tech,Toshkent,Sotuv / Savdo,,,,USD,"Excel,Communication,Sales,Russian",https://example.uz/job/67,2025-06-01T10:00:00
+seed,Frontend Developer,EPAM Uzbekistan,Toshkent,IT / Dasturlash,,,,USD,"React,JavaScript,Git,Vue,TypeScript",https://example.uz/job/68,2025-06-01T10:00:00
+seed,DevOps Engineer,UZTELECOM,Toshkent,IT / Dasturlash,,,,USD,"Kubernetes,Git,Python",https://example.uz/job/69,2025-06-01T10:00:00
+seed,Call Center Operator,IT Park Resident,Toshkent,Mijozlar bilan ishlash,3579950.0,11081400.0,7330675.0,USD,"Russian,Communication,English",https://example.uz/job/70,2025-06-01T10:00:00
+seed,Mobile Developer,Workly,Xiva,IT / Dasturlash,12725900.0,14471600.0,13598750.0,USD,"Flutter,Swift,Git,Kotlin,REST API",https://example.uz/job/71,2025-06-01T10:00:00
+seed,UI/UX Designer,Uzum Tech,Qarshi,Dizayn,19721350.0,26046350.0,22883850.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/72,2025-06-01T10:00:00
+seed,Marketing Manager,Ucell,Toshkent,Marketing,19012950.0,20961050.0,19987000.0,USD,"Google Ads,SMM,SEO,Project Management",https://example.uz/job/73,2025-06-01T10:00:00
+seed,Marketing Manager,Ucell,Andijon,Marketing,18848500.0,23124200.0,20986350.0,USD,"SEO,Project Management,SMM,Google Ads",https://example.uz/job/74,2025-06-01T10:00:00
+seed,Graphic Designer,Hamkorbank,Toshkent,Dizayn,6944850.0,13067450.0,10006150.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/75,2025-06-01T10:00:00
+seed,Sales Manager,Anorbank,Nukus,Sotuv / Savdo,8386950.0,14813150.0,11600050.0,USD,"Sales,Communication,Russian,Excel",https://example.uz/job/76,2025-06-01T10:00:00
+seed,SEO Specialist,TBC Bank UZ,Toshkent,Marketing,6894250.0,8703200.0,7798725.0,USD,"Data Analysis,Google Ads,SEO",https://example.uz/job/77,2025-06-01T10:00:00
+seed,Buxgalter,EPAM Uzbekistan,Toshkent,Buxgalteriya / Moliya,10145300.0,14307150.0,12226225.0,USD,"1C Accounting,1C,Excel",https://example.uz/job/78,2025-06-01T10:00:00
+seed,Backend Developer (PHP),EFFECT GROUP,Toshkent,IT / Dasturlash,21391150.0,25034350.0,23212750.0,USD,"Laravel,Git,MySQL,PHP",https://example.uz/job/79,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Anorbank,Samarqand,Ta'lim,5540700.0,8779100.0,7159900.0,USD,"Communication,English,Python",https://example.uz/job/80,2025-06-01T10:00:00
+seed,UI/UX Designer,Alif Tech,Toshkent,Dizayn,,,,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/81,2025-06-01T10:00:00
+seed,Data Analyst,IT Park Resident,Samarqand,Boshqa,19911100.0,25034350.0,22472725.0,USD,"Python,Power BI,Data Analysis",https://example.uz/job/82,2025-06-01T10:00:00
+seed,Mobile Developer,EPAM Uzbekistan,Qarshi,IT / Dasturlash,,,,USD,"Swift,Kotlin,Git",https://example.uz/job/83,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Payme,Toshkent,Ta'lim,8311050.0,15686000.0,11998525.0,USD,"Communication,Python,English",https://example.uz/job/84,2025-06-01T10:00:00
+seed,Project Manager,Artel,Toshkent,IT / Dasturlash,20265300.0,23731400.0,21998350.0,USD,"Project Management,English,Communication",https://example.uz/job/85,2025-06-01T10:00:00
+seed,Frontend Developer,Uzum Tech,Jizzax,IT / Dasturlash,,,,USD,"Vue,JavaScript,Git,React,TypeScript",https://example.uz/job/86,2025-06-01T10:00:00
+seed,DevOps Engineer,Ucell,Toshkent,IT / Dasturlash,17520250.0,22390500.0,19955375.0,USD,"PostgreSQL,Python,Docker",https://example.uz/job/87,2025-06-01T10:00:00
+seed,UI/UX Designer,Workly,Toshkent,Dizayn,16166700.0,19405100.0,17785900.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/88,2025-06-01T10:00:00
+seed,Frontend Developer,Artel,Toshkent,IT / Dasturlash,10385650.0,13193950.0,11789800.0,USD,"React,Figma,TypeScript",https://example.uz/job/89,2025-06-01T10:00:00
+seed,O'qituvchi (IT),IT Park Resident,Toshkent,Ta'lim,7640600.0,11941600.0,9791100.0,USD,"Python,English,Communication",https://example.uz/job/90,2025-06-01T10:00:00
+seed,Frontend Developer,Workly,Samarqand,IT / Dasturlash,13168650.0,19531600.0,16350125.0,USD,"TypeScript,Figma,Vue,JavaScript",https://example.uz/job/91,2025-06-01T10:00:00
+seed,QA Engineer,Uzum Tech,Farg'ona,IT / Dasturlash,8741150.0,10461550.0,9601350.0,USD,"SQL,Python,REST API,Git",https://example.uz/job/92,2025-06-01T10:00:00
+seed,Data Analyst,Beeline,Toshkent,Boshqa,14193300.0,19987000.0,17090150.0,USD,"Data Analysis,Excel,Python,SQL",https://example.uz/job/93,2025-06-01T10:00:00
+seed,Graphic Designer,Anorbank,Toshkent,Dizayn,7969500.0,13143350.0,10556425.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/94,2025-06-01T10:00:00
+seed,Python Developer,Anorbank,Toshkent,IT / Dasturlash,8121300.0,14332450.0,11226875.0,USD,"Django,Docker,REST API",https://example.uz/job/95,2025-06-01T10:00:00
+seed,Frontend Developer,Workly,Jizzax,IT / Dasturlash,,,,USD,"Vue,Git,Figma,React",https://example.uz/job/96,2025-06-01T10:00:00
+seed,Buxgalter,Click,Samarqand,Buxgalteriya / Moliya,7944200.0,13548150.0,10746175.0,USD,"1C,Excel,1C Accounting",https://example.uz/job/97,2025-06-01T10:00:00
+seed,Data Analyst,Hamkorbank,Termiz,Boshqa,20568900.0,22061600.0,21315250.0,USD,"Power BI,Data Analysis,Python,Excel",https://example.uz/job/98,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Alif Tech,Buxoro,IT / Dasturlash,6350300.0,11865700.0,9108000.0,USD,"MySQL,REST API,PHP,Laravel",https://example.uz/job/99,2025-06-01T10:00:00
+seed,Call Center Operator,Hamkorbank,Toshkent,Mijozlar bilan ishlash,5755750.0,11068750.0,8412250.0,USD,"Communication,English,Russian",https://example.uz/job/100,2025-06-01T10:00:00
+seed,Frontend Developer,Click,Namangan,IT / Dasturlash,24414500.0,28816700.0,26615600.0,USD,"TypeScript,Git,React,Vue",https://example.uz/job/101,2025-06-01T10:00:00
+seed,Python Developer,Click,Andijon,IT / Dasturlash,,,,USD,"SQL,Django,Docker,PostgreSQL,Git,Python,REST API",https://example.uz/job/102,2025-06-01T10:00:00
+seed,Call Center Operator,Anorbank,Samarqand,Mijozlar bilan ishlash,4414850.0,8968850.0,6691850.0,USD,"English,Communication,Russian",https://example.uz/job/103,2025-06-01T10:00:00
+seed,Buxgalter,Billz,Toshkent,Buxgalteriya / Moliya,8753800.0,11245850.0,9999825.0,USD,"Excel,1C,1C Accounting",https://example.uz/job/104,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),EPAM Uzbekistan,Andijon,IT / Dasturlash,38949350.0,41934750.0,40442050.0,USD,"Project Management,English,Git",https://example.uz/job/105,2025-06-01T10:00:00
+seed,SMM Manager,Alif Tech,Toshkent,Marketing,10942250.0,17140750.0,14041500.0,USD,"Communication,SMM,Targeting,Photoshop",https://example.uz/job/106,2025-06-01T10:00:00
+seed,Sales Manager,Ucell,Toshkent,Sotuv / Savdo,,,,USD,"Russian,Sales,Excel,Communication",https://example.uz/job/107,2025-06-01T10:00:00
+seed,Frontend Developer,Davr Bank,Toshkent,IT / Dasturlash,7273750.0,9348350.0,8311050.0,USD,"Figma,Vue,Git,React,JavaScript",https://example.uz/job/108,2025-06-01T10:00:00
+seed,SEO Specialist,Payme,Xiva,Marketing,,,,USD,"Google Ads,SEO,Data Analysis",https://example.uz/job/109,2025-06-01T10:00:00
+seed,Buxgalter,MyTaxi,Qarshi,Buxgalteriya / Moliya,8943550.0,14408350.0,11675950.0,USD,"1C,Excel,1C Accounting",https://example.uz/job/110,2025-06-01T10:00:00
+seed,SEO Specialist,IT Park Resident,Toshkent,Marketing,7463500.0,12814450.0,10138975.0,USD,"Google Ads,Data Analysis,SEO",https://example.uz/job/111,2025-06-01T10:00:00
+seed,UI/UX Designer,EPAM Uzbekistan,Toshkent,Dizayn,12814450.0,19923750.0,16369100.0,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/112,2025-06-01T10:00:00
+seed,Frontend Developer,Davr Bank,Toshkent,IT / Dasturlash,,,,USD,"JavaScript,TypeScript,Git,React,Vue",https://example.uz/job/113,2025-06-01T10:00:00
+seed,Buxgalter,TBC Bank UZ,Nukus,Buxgalteriya / Moliya,8741150.0,14016200.0,11378675.0,USD,"1C,1C Accounting,Excel",https://example.uz/job/114,2025-06-01T10:00:00
+seed,Project Manager,Hamkorbank,Qarshi,IT / Dasturlash,26122250.0,27437850.0,26780050.0,USD,"Communication,Excel,English",https://example.uz/job/115,2025-06-01T10:00:00
+seed,SMM Manager,Ucell,Toshkent,Marketing,7665900.0,13067450.0,10366675.0,USD,"SMM,Targeting,Photoshop",https://example.uz/job/116,2025-06-01T10:00:00
+seed,Graphic Designer,Beeline,Andijon,Dizayn,5173850.0,7969500.0,6571675.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/117,2025-06-01T10:00:00
+seed,Marketing Manager,Uzum Tech,Samarqand,Marketing,,,,USD,"Google Ads,SMM,SEO,Project Management",https://example.uz/job/118,2025-06-01T10:00:00
+seed,Project Manager,Payme,Toshkent,IT / Dasturlash,24933150.0,27817350.0,26375250.0,USD,"Communication,English,Excel,Project Management",https://example.uz/job/119,2025-06-01T10:00:00
+seed,Mobile Developer,IT Park Resident,Farg'ona,IT / Dasturlash,9917600.0,17064850.0,13491225.0,USD,"Flutter,Swift,Kotlin,REST API,Git",https://example.uz/job/120,2025-06-01T10:00:00
+seed,SEO Specialist,Davr Bank,Samarqand,Marketing,9158600.0,13851750.0,11505175.0,USD,"SEO,Data Analysis,Google Ads",https://example.uz/job/121,2025-06-01T10:00:00
+seed,Graphic Designer,Click,Farg'ona,Dizayn,8171900.0,14636050.0,11403975.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/122,2025-06-01T10:00:00
+seed,Call Center Operator,MyTaxi,Samarqand,Mijozlar bilan ishlash,6135250.0,9765800.0,7950525.0,USD,"Communication,English,Russian",https://example.uz/job/123,2025-06-01T10:00:00
+seed,Sales Manager,Anorbank,Toshkent,Sotuv / Savdo,12498200.0,18608150.0,15553175.0,USD,"Russian,Excel,Sales",https://example.uz/job/124,2025-06-01T10:00:00
+seed,Sales Manager,Alif Tech,Toshkent,Sotuv / Savdo,,,,USD,"Sales,Russian,Excel,Communication",https://example.uz/job/125,2025-06-01T10:00:00
+seed,SEO Specialist,Ucell,Toshkent,Marketing,8336350.0,13801150.0,11068750.0,USD,"Data Analysis,SEO,Google Ads",https://example.uz/job/126,2025-06-01T10:00:00
+seed,Mobile Developer,TBC Bank UZ,Nukus,IT / Dasturlash,10588050.0,12472900.0,11530475.0,USD,"Flutter,REST API,Kotlin",https://example.uz/job/127,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Alif Tech,Qarshi,Ta'lim,8602000.0,14370400.0,11486200.0,USD,"Communication,English,Python",https://example.uz/job/128,2025-06-01T10:00:00
+seed,Buxgalter,PDP Academy,Buxoro,Buxgalteriya / Moliya,7412900.0,8880300.0,8146600.0,USD,"Excel,1C,1C Accounting",https://example.uz/job/129,2025-06-01T10:00:00
+seed,QA Engineer,PDP Academy,Toshkent,IT / Dasturlash,14572800.0,19354500.0,16963650.0,USD,"REST API,SQL,Git,Python",https://example.uz/job/130,2025-06-01T10:00:00
+seed,Frontend Developer,EPAM Uzbekistan,Toshkent,IT / Dasturlash,21783300.0,29335350.0,25559325.0,USD,"TypeScript,React,JavaScript,Git,Vue,Figma",https://example.uz/job/131,2025-06-01T10:00:00
+seed,Frontend Developer,TBC Bank UZ,Qarshi,IT / Dasturlash,27387250.0,34281500.0,30834375.0,USD,"React,Figma,Git,JavaScript,TypeScript",https://example.uz/job/132,2025-06-01T10:00:00
+seed,SEO Specialist,Alif Tech,Xiva,Marketing,6299700.0,8399600.0,7349650.0,USD,"Data Analysis,SEO,Google Ads",https://example.uz/job/133,2025-06-01T10:00:00
+seed,Graphic Designer,TBC Bank UZ,Toshkent,Dizayn,,,,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/134,2025-06-01T10:00:00
+seed,SEO Specialist,Ucell,Toshkent,Marketing,,,,USD,"SEO,Google Ads,Data Analysis",https://example.uz/job/135,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Click,Toshkent,IT / Dasturlash,39240300.0,44338250.0,41789275.0,USD,"Project Management,English,Git",https://example.uz/job/136,2025-06-01T10:00:00
+seed,Call Center Operator,EFFECT GROUP,Farg'ona,Mijozlar bilan ishlash,2719750.0,4376900.0,3548325.0,USD,"English,Communication,Russian",https://example.uz/job/137,2025-06-01T10:00:00
+seed,Sales Manager,Payme,Farg'ona,Sotuv / Savdo,7956850.0,13156000.0,10556425.0,USD,"Sales,Communication,Russian,Excel",https://example.uz/job/138,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Hamkorbank,Toshkent,IT / Dasturlash,20062900.0,23225400.0,21644150.0,USD,"MySQL,REST API,Laravel",https://example.uz/job/139,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Najot Ta'lim,Toshkent,IT / Dasturlash,24477750.0,28411900.0,26444825.0,USD,"Project Management,Git,Communication,English",https://example.uz/job/140,2025-06-01T10:00:00
+seed,Call Center Operator,Payme,Samarqand,Mijozlar bilan ishlash,4174500.0,7855650.0,6015075.0,USD,"Russian,Communication,English",https://example.uz/job/141,2025-06-01T10:00:00
+seed,Project Manager,PDP Academy,Toshkent,IT / Dasturlash,28133600.0,34180300.0,31156950.0,USD,"Project Management,Excel,English",https://example.uz/job/142,2025-06-01T10:00:00
+seed,DevOps Engineer,Uzum Tech,Qarshi,IT / Dasturlash,33294800.0,40176400.0,36735600.0,USD,"Docker,Python,Git,PostgreSQL,Kubernetes",https://example.uz/job/143,2025-06-01T10:00:00
+seed,SMM Manager,Click,Toshkent,Marketing,6691850.0,13434300.0,10063075.0,USD,"Photoshop,SMM,Communication,Targeting",https://example.uz/job/144,2025-06-01T10:00:00
+seed,Marketing Manager,Anorbank,Toshkent,Marketing,6995450.0,12194600.0,9595025.0,USD,"SMM,SEO,Project Management,Google Ads",https://example.uz/job/145,2025-06-01T10:00:00
+seed,Python Developer,Payme,Samarqand,IT / Dasturlash,12283150.0,19177400.0,15730275.0,USD,"PostgreSQL,Docker,SQL,REST API",https://example.uz/job/146,2025-06-01T10:00:00
+seed,Sales Manager,Davr Bank,Namangan,Sotuv / Savdo,,,,USD,"Communication,Russian,Sales",https://example.uz/job/147,2025-06-01T10:00:00
+seed,QA Engineer,Workly,Toshkent,IT / Dasturlash,13459600.0,19746650.0,16603125.0,USD,"REST API,Git,Python,SQL",https://example.uz/job/148,2025-06-01T10:00:00
+seed,Backend Developer (PHP),MyTaxi,Toshkent,IT / Dasturlash,,,,USD,"Laravel,REST API,MySQL",https://example.uz/job/149,2025-06-01T10:00:00
+seed,Graphic Designer,UZTELECOM,Jizzax,Dizayn,9158600.0,12181950.0,10670275.0,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/150,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Davr Bank,Andijon,IT / Dasturlash,43376850.0,47791700.0,45584275.0,USD,"Git,English,Project Management",https://example.uz/job/151,2025-06-01T10:00:00
+seed,SMM Manager,IT Park Resident,Toshkent,Marketing,,,,USD,"Targeting,Communication,SMM",https://example.uz/job/152,2025-06-01T10:00:00
+seed,QA Engineer,EFFECT GROUP,Toshkent,IT / Dasturlash,,,,USD,"Python,Git,REST API",https://example.uz/job/153,2025-06-01T10:00:00
+seed,Buxgalter,Beeline,Toshkent,Buxgalteriya / Moliya,8374300.0,10094700.0,9234500.0,USD,"1C,Excel,1C Accounting",https://example.uz/job/154,2025-06-01T10:00:00
+seed,Frontend Developer,Click,Toshkent,IT / Dasturlash,17140750.0,20277950.0,18709350.0,USD,"JavaScript,Vue,Figma,React,TypeScript,Git",https://example.uz/job/155,2025-06-01T10:00:00
+seed,Sales Manager,Ucell,Toshkent,Sotuv / Savdo,8475500.0,10309750.0,9392625.0,USD,"Russian,Sales,Communication",https://example.uz/job/156,2025-06-01T10:00:00
+seed,Mobile Developer,IT Park Resident,Samarqand,IT / Dasturlash,,,,USD,"Git,REST API,Swift",https://example.uz/job/157,2025-06-01T10:00:00
+seed,SEO Specialist,Davr Bank,Toshkent,Marketing,5894900.0,10588050.0,8241475.0,USD,"Google Ads,SEO,Data Analysis",https://example.uz/job/158,2025-06-01T10:00:00
+seed,QA Engineer,Anorbank,Toshkent,IT / Dasturlash,,,,USD,"Python,REST API,SQL,Git",https://example.uz/job/159,2025-06-01T10:00:00
+seed,QA Engineer,EFFECT GROUP,Toshkent,IT / Dasturlash,,,,USD,"Git,Python,SQL",https://example.uz/job/160,2025-06-01T10:00:00
+seed,Call Center Operator,MyTaxi,Andijon,Mijozlar bilan ishlash,,,,USD,"English,Russian,Communication",https://example.uz/job/161,2025-06-01T10:00:00
+seed,Project Manager,Hamkorbank,Toshkent,IT / Dasturlash,16887750.0,21138150.0,19012950.0,USD,"English,Communication,Project Management,Excel",https://example.uz/job/162,2025-06-01T10:00:00
+seed,Frontend Developer,Billz,Qarshi,IT / Dasturlash,8652600.0,13889700.0,11271150.0,USD,"TypeScript,Figma,JavaScript",https://example.uz/job/163,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),UZTELECOM,Buxoro,IT / Dasturlash,42263650.0,47741100.0,45002375.0,USD,"Communication,Git,Project Management,English",https://example.uz/job/164,2025-06-01T10:00:00
+seed,SEO Specialist,MyTaxi,Toshkent,Marketing,8867650.0,14749900.0,11808775.0,USD,"Data Analysis,SEO,Google Ads",https://example.uz/job/165,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Billz,Toshkent,IT / Dasturlash,39796900.0,44439450.0,42118175.0,USD,"Project Management,Communication,English",https://example.uz/job/166,2025-06-01T10:00:00
+seed,Data Analyst,Najot Ta'lim,Andijon,Boshqa,21808600.0,23402500.0,22605550.0,USD,"Excel,Data Analysis,Python,Power BI",https://example.uz/job/167,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Billz,Toshkent,IT / Dasturlash,23326600.0,30828050.0,27077325.0,USD,"PHP,Git,Laravel,MySQL",https://example.uz/job/168,2025-06-01T10:00:00
+seed,DevOps Engineer,Billz,Toshkent,IT / Dasturlash,31688250.0,33788150.0,32738200.0,USD,"Docker,Kubernetes,Git,Python",https://example.uz/job/169,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Davr Bank,Nukus,IT / Dasturlash,23680800.0,29487150.0,26583975.0,USD,"REST API,Git,MySQL,Laravel",https://example.uz/job/170,2025-06-01T10:00:00
+seed,Backend Developer (PHP),UZTELECOM,Samarqand,IT / Dasturlash,,,,USD,"Git,MySQL,PHP,Laravel,REST API",https://example.uz/job/171,2025-06-01T10:00:00
+seed,SEO Specialist,IT Park Resident,Toshkent,Marketing,,,,USD,"SEO,Data Analysis,Google Ads",https://example.uz/job/172,2025-06-01T10:00:00
+seed,Mobile Developer,Artel,Farg'ona,IT / Dasturlash,11574750.0,13889700.0,12732225.0,USD,"REST API,Flutter,Swift,Kotlin,Git",https://example.uz/job/173,2025-06-01T10:00:00
+seed,Data Analyst,Hamkorbank,Farg'ona,Boshqa,22137500.0,25236750.0,23687125.0,USD,"Power BI,SQL,Python,Excel,Data Analysis",https://example.uz/job/174,2025-06-01T10:00:00
+seed,UI/UX Designer,Hamkorbank,Toshkent,Dizayn,19835200.0,23946450.0,21890825.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/175,2025-06-01T10:00:00
+seed,SMM Manager,EFFECT GROUP,Toshkent,Marketing,4465450.0,9879650.0,7172550.0,USD,"Communication,SMM,Photoshop,Targeting",https://example.uz/job/176,2025-06-01T10:00:00
+seed,Marketing Manager,Davr Bank,Toshkent,Marketing,13383700.0,17558200.0,15470950.0,USD,"SMM,SEO,Project Management",https://example.uz/job/177,2025-06-01T10:00:00
+seed,DevOps Engineer,Beeline,Toshkent,IT / Dasturlash,32877350.0,34483900.0,33680625.0,USD,"Docker,Kubernetes,Git,Python",https://example.uz/job/178,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Najot Ta'lim,Toshkent,IT / Dasturlash,,,,USD,"English,Communication,Project Management,Git",https://example.uz/job/179,2025-06-01T10:00:00
+seed,Mobile Developer,Payme,Namangan,IT / Dasturlash,19822550.0,25590950.0,22706750.0,USD,"Swift,Kotlin,Flutter,REST API,Git",https://example.uz/job/180,2025-06-01T10:00:00
+seed,Project Manager,Payme,Andijon,IT / Dasturlash,,,,USD,"Project Management,Excel,English,Communication",https://example.uz/job/181,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Ucell,Jizzax,Ta'lim,4098600.0,6906900.0,5502750.0,USD,"Python,Communication,English",https://example.uz/job/182,2025-06-01T10:00:00
+seed,Call Center Operator,Payme,Toshkent,Mijozlar bilan ishlash,6249100.0,9070050.0,7659575.0,USD,"Communication,Russian,English",https://example.uz/job/183,2025-06-01T10:00:00
+seed,SMM Manager,MyTaxi,Toshkent,Marketing,6211150.0,11777150.0,8994150.0,USD,"SMM,Photoshop,Targeting,Communication",https://example.uz/job/184,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Beeline,Toshkent,IT / Dasturlash,14901700.0,20277950.0,17589825.0,USD,"Project Management,Git,Communication,English",https://example.uz/job/185,2025-06-01T10:00:00
+seed,Marketing Manager,Click,Buxoro,Marketing,,,,USD,"SMM,SEO,Project Management,Google Ads",https://example.uz/job/186,2025-06-01T10:00:00
+seed,SEO Specialist,Hamkorbank,Toshkent,Marketing,6691850.0,13333100.0,10012475.0,USD,"SEO,Google Ads,Data Analysis",https://example.uz/job/187,2025-06-01T10:00:00
+seed,Project Manager,UZTELECOM,Toshkent,IT / Dasturlash,,,,USD,"Communication,Project Management,Excel",https://example.uz/job/188,2025-06-01T10:00:00
+seed,Frontend Developer,EFFECT GROUP,Toshkent,IT / Dasturlash,27437850.0,32219550.0,29828700.0,USD,"JavaScript,TypeScript,Git,Vue",https://example.uz/job/189,2025-06-01T10:00:00
+seed,Graphic Designer,Najot Ta'lim,Toshkent,Dizayn,4402200.0,11271150.0,7836675.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/190,2025-06-01T10:00:00
+seed,Graphic Designer,Artel,Toshkent,Dizayn,8791750.0,12245200.0,10518475.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/191,2025-06-01T10:00:00
+seed,Project Manager,Billz,Toshkent,IT / Dasturlash,10891650.0,14939650.0,12915650.0,USD,"English,Excel,Communication,Project Management",https://example.uz/job/192,2025-06-01T10:00:00
+seed,Data Analyst,Billz,Nukus,Boshqa,14256550.0,18405750.0,16331150.0,USD,"Excel,Data Analysis,SQL,Power BI,Python",https://example.uz/job/193,2025-06-01T10:00:00
+seed,Buxgalter,Ucell,Toshkent,Buxgalteriya / Moliya,8361650.0,13598750.0,10980200.0,USD,"1C Accounting,Excel,1C",https://example.uz/job/194,2025-06-01T10:00:00
+seed,Graphic Designer,EPAM Uzbekistan,Buxoro,Dizayn,12586750.0,14876400.0,13731575.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/195,2025-06-01T10:00:00
+seed,DevOps Engineer,Beeline,Samarqand,IT / Dasturlash,30360000.0,33965250.0,32162625.0,USD,"Git,Docker,PostgreSQL,Python,Kubernetes",https://example.uz/job/196,2025-06-01T10:00:00
+seed,Frontend Developer,Payme,Toshkent,IT / Dasturlash,8311050.0,13282500.0,10796775.0,USD,"Figma,Vue,TypeScript,React",https://example.uz/job/197,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Artel,Jizzax,IT / Dasturlash,13990900.0,20012300.0,17001600.0,USD,"Communication,English,Git,Project Management",https://example.uz/job/198,2025-06-01T10:00:00
+seed,Project Manager,Billz,Buxoro,IT / Dasturlash,,,,USD,"Project Management,Communication,English,Excel",https://example.uz/job/199,2025-06-01T10:00:00
+seed,SMM Manager,Najot Ta'lim,Termiz,Marketing,9550750.0,11372350.0,10461550.0,USD,"Targeting,SMM,Photoshop,Communication",https://example.uz/job/200,2025-06-01T10:00:00
+seed,Marketing Manager,PDP Academy,Nukus,Marketing,10828400.0,17229300.0,14028850.0,USD,"Google Ads,SEO,SMM",https://example.uz/job/201,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),EFFECT GROUP,Buxoro,IT / Dasturlash,,,,USD,"Project Management,Communication,Git",https://example.uz/job/202,2025-06-01T10:00:00
+seed,Python Developer,MyTaxi,Toshkent,IT / Dasturlash,,,,USD,"REST API,SQL,PostgreSQL,Git,Docker",https://example.uz/job/203,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Payme,Toshkent,IT / Dasturlash,21214050.0,22947100.0,22080575.0,USD,"Git,REST API,MySQL,Laravel",https://example.uz/job/204,2025-06-01T10:00:00
+seed,SEO Specialist,Alif Tech,Toshkent,Marketing,,,,USD,"Google Ads,Data Analysis,SEO",https://example.uz/job/205,2025-06-01T10:00:00
+seed,Data Analyst,Artel,Toshkent,Boshqa,14193300.0,16520900.0,15357100.0,USD,"Power BI,SQL,Data Analysis",https://example.uz/job/206,2025-06-01T10:00:00
+seed,SEO Specialist,Alif Tech,Toshkent,Marketing,12650000.0,20100850.0,16375425.0,USD,"Google Ads,Data Analysis,SEO",https://example.uz/job/207,2025-06-01T10:00:00
+seed,Graphic Designer,Workly,Toshkent,Dizayn,5970800.0,11068750.0,8519775.0,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/208,2025-06-01T10:00:00
+seed,DevOps Engineer,EPAM Uzbekistan,Jizzax,IT / Dasturlash,,,,USD,"PostgreSQL,Python,Git",https://example.uz/job/209,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Workly,Toshkent,IT / Dasturlash,,,,USD,"REST API,MySQL,Git",https://example.uz/job/210,2025-06-01T10:00:00
+seed,Buxgalter,Hamkorbank,Farg'ona,Buxgalteriya / Moliya,9044750.0,12232550.0,10638650.0,USD,"Excel,1C Accounting,1C",https://example.uz/job/211,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Payme,Toshkent,IT / Dasturlash,15129400.0,20315900.0,17722650.0,USD,"PHP,Laravel,Git,MySQL,REST API",https://example.uz/job/212,2025-06-01T10:00:00
+seed,SEO Specialist,PDP Academy,Toshkent,Marketing,,,,USD,"Data Analysis,Google Ads,SEO",https://example.uz/job/213,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Hamkorbank,Xiva,IT / Dasturlash,,,,USD,"Git,Project Management,English",https://example.uz/job/214,2025-06-01T10:00:00
+seed,UI/UX Designer,Artel,Jizzax,Dizayn,15888400.0,18759950.0,17324175.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/215,2025-06-01T10:00:00
+seed,SEO Specialist,IT Park Resident,Samarqand,Marketing,10474200.0,14964950.0,12719575.0,USD,"SEO,Data Analysis,Google Ads",https://example.uz/job/216,2025-06-01T10:00:00
+seed,Project Manager,PDP Academy,Namangan,IT / Dasturlash,14421000.0,19455700.0,16938350.0,USD,"Project Management,Communication,English",https://example.uz/job/217,2025-06-01T10:00:00
+seed,Frontend Developer,Click,Toshkent,IT / Dasturlash,6527400.0,13269850.0,9898625.0,USD,"TypeScript,Vue,Git",https://example.uz/job/218,2025-06-01T10:00:00
+seed,Buxgalter,Workly,Toshkent,Buxgalteriya / Moliya,8981500.0,10575400.0,9778450.0,USD,"Excel,1C Accounting,1C",https://example.uz/job/219,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Alif Tech,Termiz,Ta'lim,6704500.0,12915650.0,9810075.0,USD,"Communication,English,Python",https://example.uz/job/220,2025-06-01T10:00:00
+seed,Graphic Designer,PDP Academy,Samarqand,Dizayn,8184550.0,13054800.0,10619675.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/221,2025-06-01T10:00:00
+seed,DevOps Engineer,Uzum Tech,Samarqand,IT / Dasturlash,,,,USD,"PostgreSQL,Git,Python",https://example.uz/job/222,2025-06-01T10:00:00
+seed,DevOps Engineer,Billz,Namangan,IT / Dasturlash,18620800.0,21998350.0,20309575.0,USD,"Python,Git,PostgreSQL,Kubernetes,Docker",https://example.uz/job/223,2025-06-01T10:00:00
+seed,SEO Specialist,EFFECT GROUP,Toshkent,Marketing,11018150.0,15723950.0,13371050.0,USD,"Google Ads,Data Analysis,SEO",https://example.uz/job/224,2025-06-01T10:00:00
+seed,SMM Manager,EPAM Uzbekistan,Samarqand,Marketing,11347050.0,14598100.0,12972575.0,USD,"SMM,Targeting,Photoshop,Communication",https://example.uz/job/225,2025-06-01T10:00:00
+seed,Project Manager,Billz,Toshkent,IT / Dasturlash,,,,USD,"Communication,English,Project Management,Excel",https://example.uz/job/226,2025-06-01T10:00:00
+seed,Sales Manager,Hamkorbank,Buxoro,Sotuv / Savdo,,,,USD,"Communication,Sales,Russian",https://example.uz/job/227,2025-06-01T10:00:00
+seed,SEO Specialist,EFFECT GROUP,Toshkent,Marketing,12346400.0,19569550.0,15957975.0,USD,"SEO,Google Ads,Data Analysis",https://example.uz/job/228,2025-06-01T10:00:00
+seed,Frontend Developer,Artel,Termiz,IT / Dasturlash,16078150.0,19367150.0,17722650.0,USD,"Git,React,TypeScript,Vue",https://example.uz/job/229,2025-06-01T10:00:00
+seed,Call Center Operator,TBC Bank UZ,Toshkent,Mijozlar bilan ishlash,3769700.0,11233200.0,7501450.0,USD,"English,Russian,Communication",https://example.uz/job/230,2025-06-01T10:00:00
+seed,Graphic Designer,EFFECT GROUP,Toshkent,Dizayn,10120000.0,13434300.0,11777150.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/231,2025-06-01T10:00:00
+seed,Marketing Manager,Uzum Tech,Samarqand,Marketing,10107350.0,13244550.0,11675950.0,USD,"Google Ads,SMM,SEO,Project Management",https://example.uz/job/232,2025-06-01T10:00:00
+seed,SMM Manager,Alif Tech,Andijon,Marketing,6565350.0,9133300.0,7849325.0,USD,"Photoshop,Targeting,Communication",https://example.uz/job/233,2025-06-01T10:00:00
+seed,Graphic Designer,Davr Bank,Toshkent,Dizayn,,,,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/234,2025-06-01T10:00:00
+seed,UI/UX Designer,Payme,Toshkent,Dizayn,17292550.0,19202700.0,18247625.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/235,2025-06-01T10:00:00
+seed,Python Developer,MyTaxi,Qarshi,IT / Dasturlash,24313300.0,25957800.0,25135550.0,USD,"Django,Git,Docker,REST API,PostgreSQL,Python,SQL",https://example.uz/job/236,2025-06-01T10:00:00
+seed,UI/UX Designer,Beeline,Toshkent,Dizayn,5996100.0,12675300.0,9335700.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/237,2025-06-01T10:00:00
+seed,Project Manager,Najot Ta'lim,Samarqand,IT / Dasturlash,24465100.0,26413200.0,25439150.0,USD,"English,Project Management,Excel",https://example.uz/job/238,2025-06-01T10:00:00
+seed,SMM Manager,Click,Samarqand,Marketing,,,,USD,"Communication,SMM,Targeting,Photoshop",https://example.uz/job/239,2025-06-01T10:00:00
+seed,SEO Specialist,Najot Ta'lim,Toshkent,Marketing,4604600.0,10638650.0,7621625.0,USD,"Data Analysis,Google Ads,SEO",https://example.uz/job/240,2025-06-01T10:00:00
+seed,SMM Manager,MyTaxi,Samarqand,Marketing,10461550.0,13839100.0,12150325.0,USD,"Targeting,Photoshop,Communication",https://example.uz/job/241,2025-06-01T10:00:00
+seed,Sales Manager,Anorbank,Samarqand,Sotuv / Savdo,7008100.0,8311050.0,7659575.0,USD,"Communication,Sales,Excel",https://example.uz/job/242,2025-06-01T10:00:00
+seed,Sales Manager,EPAM Uzbekistan,Nukus,Sotuv / Savdo,13156000.0,18127450.0,15641725.0,USD,"Excel,Communication,Russian",https://example.uz/job/243,2025-06-01T10:00:00
+seed,Graphic Designer,Artel,Toshkent,Dizayn,9816400.0,13067450.0,11441925.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/244,2025-06-01T10:00:00
+seed,Sales Manager,Payme,Namangan,Sotuv / Savdo,6628600.0,14092100.0,10360350.0,USD,"Sales,Russian,Communication,Excel",https://example.uz/job/245,2025-06-01T10:00:00
+seed,Project Manager,EFFECT GROUP,Toshkent,IT / Dasturlash,23073600.0,30246150.0,26659875.0,USD,"Excel,English,Communication",https://example.uz/job/246,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Workly,Toshkent,Ta'lim,6135250.0,7893600.0,7014425.0,USD,"Python,English,Communication",https://example.uz/job/247,2025-06-01T10:00:00
+seed,Mobile Developer,Davr Bank,Andijon,IT / Dasturlash,11840400.0,15217950.0,13529175.0,USD,"REST API,Kotlin,Swift",https://example.uz/job/248,2025-06-01T10:00:00
+seed,Call Center Operator,Davr Bank,Toshkent,Mijozlar bilan ishlash,,,,USD,"English,Communication,Russian",https://example.uz/job/249,2025-06-01T10:00:00
+seed,Call Center Operator,Hamkorbank,Toshkent,Mijozlar bilan ishlash,2896850.0,7779750.0,5338300.0,USD,"Russian,Communication,English",https://example.uz/job/250,2025-06-01T10:00:00
+seed,SMM Manager,Uzum Tech,Namangan,Marketing,11283800.0,13016850.0,12150325.0,USD,"Communication,Targeting,SMM",https://example.uz/job/251,2025-06-01T10:00:00
+seed,Buxgalter,EFFECT GROUP,Toshkent,Buxgalteriya / Moliya,4680500.0,11992200.0,8336350.0,USD,"1C Accounting,1C,Excel",https://example.uz/job/252,2025-06-01T10:00:00
+seed,Frontend Developer,Beeline,Toshkent,IT / Dasturlash,16229950.0,20391800.0,18310875.0,USD,"Vue,React,Git,TypeScript,Figma",https://example.uz/job/253,2025-06-01T10:00:00
+seed,Sales Manager,Alif Tech,Jizzax,Sotuv / Savdo,,,,USD,"Communication,Russian,Excel",https://example.uz/job/254,2025-06-01T10:00:00
+seed,Sales Manager,Alif Tech,Jizzax,Sotuv / Savdo,9791100.0,15407700.0,12599400.0,USD,"Communication,Sales,Russian",https://example.uz/job/255,2025-06-01T10:00:00
+seed,Buxgalter,Click,Toshkent,Buxgalteriya / Moliya,7362300.0,9841700.0,8602000.0,USD,"1C,1C Accounting,Excel",https://example.uz/job/256,2025-06-01T10:00:00
+seed,Frontend Developer,Uzum Tech,Toshkent,IT / Dasturlash,17887100.0,23023000.0,20455050.0,USD,"Git,JavaScript,React,Figma,TypeScript,Vue",https://example.uz/job/257,2025-06-01T10:00:00
+seed,UI/UX Designer,Davr Bank,Toshkent,Dizayn,6514750.0,8677900.0,7596325.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/258,2025-06-01T10:00:00
+seed,SMM Manager,Payme,Nukus,Marketing,,,,USD,"Photoshop,Communication,Targeting",https://example.uz/job/259,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Workly,Qarshi,IT / Dasturlash,,,,USD,"Communication,English,Git",https://example.uz/job/260,2025-06-01T10:00:00
+seed,Data Analyst,Ucell,Qarshi,Boshqa,14572800.0,20341200.0,17457000.0,USD,"Power BI,Data Analysis,SQL,Python,Excel",https://example.uz/job/261,2025-06-01T10:00:00
+seed,Buxgalter,TBC Bank UZ,Toshkent,Buxgalteriya / Moliya,9917600.0,12738550.0,11328075.0,USD,"Excel,1C Accounting,1C",https://example.uz/job/262,2025-06-01T10:00:00
+seed,SMM Manager,Payme,Toshkent,Marketing,11005500.0,15698650.0,13352075.0,USD,"Communication,SMM,Targeting",https://example.uz/job/263,2025-06-01T10:00:00
+seed,Sales Manager,PDP Academy,Buxoro,Sotuv / Savdo,9614000.0,16356450.0,12985225.0,USD,"Russian,Sales,Communication",https://example.uz/job/264,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Workly,Namangan,IT / Dasturlash,11195250.0,17659400.0,14427325.0,USD,"Laravel,PHP,REST API,MySQL,Git",https://example.uz/job/265,2025-06-01T10:00:00
+seed,O'qituvchi (IT),UZTELECOM,Samarqand,Ta'lim,9677250.0,11030800.0,10354025.0,USD,"Communication,Python,English",https://example.uz/job/266,2025-06-01T10:00:00
+seed,QA Engineer,Najot Ta'lim,Jizzax,IT / Dasturlash,11258500.0,16090800.0,13674650.0,USD,"REST API,SQL,Python",https://example.uz/job/267,2025-06-01T10:00:00
+seed,SMM Manager,EFFECT GROUP,Andijon,Marketing,10436250.0,17406400.0,13921325.0,USD,"Communication,Photoshop,Targeting,SMM",https://example.uz/job/268,2025-06-01T10:00:00
+seed,Call Center Operator,Ucell,Toshkent,Mijozlar bilan ishlash,4920850.0,8209850.0,6565350.0,USD,"English,Russian,Communication",https://example.uz/job/269,2025-06-01T10:00:00
+seed,Frontend Developer,Ucell,Farg'ona,IT / Dasturlash,21454400.0,26463800.0,23959100.0,USD,"Figma,React,JavaScript,Git",https://example.uz/job/270,2025-06-01T10:00:00
+seed,SMM Manager,Alif Tech,Toshkent,Marketing,6970150.0,11460900.0,9215525.0,USD,"Targeting,Communication,SMM",https://example.uz/job/271,2025-06-01T10:00:00
+seed,SEO Specialist,PDP Academy,Andijon,Marketing,,,,USD,"Google Ads,Data Analysis,SEO",https://example.uz/job/272,2025-06-01T10:00:00
+seed,Data Analyst,Uzum Tech,Nukus,Boshqa,20366500.0,25780700.0,23073600.0,USD,"Data Analysis,Power BI,SQL",https://example.uz/job/273,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),TBC Bank UZ,Toshkent,IT / Dasturlash,34015850.0,36166350.0,35091100.0,USD,"Project Management,Git,Communication",https://example.uz/job/274,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Billz,Toshkent,IT / Dasturlash,,,,USD,"Laravel,PHP,Git,REST API,MySQL",https://example.uz/job/275,2025-06-01T10:00:00
+seed,Project Manager,Anorbank,Toshkent,IT / Dasturlash,,,,USD,"Project Management,Excel,Communication,English",https://example.uz/job/276,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Click,Samarqand,Ta'lim,,,,USD,"Python,Communication,English",https://example.uz/job/277,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Beeline,Toshkent,IT / Dasturlash,26489100.0,32902650.0,29695875.0,USD,"English,Project Management,Communication",https://example.uz/job/278,2025-06-01T10:00:00
+seed,Backend Developer (PHP),MyTaxi,Samarqand,IT / Dasturlash,12169300.0,15369750.0,13769525.0,USD,"Git,REST API,MySQL,PHP",https://example.uz/job/279,2025-06-01T10:00:00
+seed,Frontend Developer,EPAM Uzbekistan,Namangan,IT / Dasturlash,7767100.0,13156000.0,10461550.0,USD,"Vue,Figma,Git",https://example.uz/job/280,2025-06-01T10:00:00
+seed,Data Analyst,Click,Toshkent,Boshqa,20973700.0,28563700.0,24768700.0,USD,"Power BI,Data Analysis,Excel",https://example.uz/job/281,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Anorbank,Andijon,IT / Dasturlash,16495600.0,22188100.0,19341850.0,USD,"English,Project Management,Communication",https://example.uz/job/282,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Beeline,Toshkent,Ta'lim,7590000.0,9778450.0,8684225.0,USD,"Python,Communication,English",https://example.uz/job/283,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Beeline,Toshkent,IT / Dasturlash,20328550.0,23731400.0,22029975.0,USD,"Laravel,REST API,MySQL,Git",https://example.uz/job/284,2025-06-01T10:00:00
+seed,DevOps Engineer,MyTaxi,Qarshi,IT / Dasturlash,,,,USD,"Docker,Python,PostgreSQL,Git,Kubernetes",https://example.uz/job/285,2025-06-01T10:00:00
+seed,SEO Specialist,TBC Bank UZ,Buxoro,Marketing,10259150.0,14699300.0,12479225.0,USD,"Google Ads,SEO,Data Analysis",https://example.uz/job/286,2025-06-01T10:00:00
+seed,Marketing Manager,TBC Bank UZ,Toshkent,Marketing,13965600.0,20391800.0,17178700.0,USD,"Project Management,SMM,SEO,Google Ads",https://example.uz/job/287,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Beeline,Toshkent,IT / Dasturlash,22744700.0,24996400.0,23870550.0,USD,"MySQL,Laravel,Git",https://example.uz/job/288,2025-06-01T10:00:00
+seed,SEO Specialist,Anorbank,Toshkent,Marketing,10183250.0,13775850.0,11979550.0,USD,"SEO,Data Analysis,Google Ads",https://example.uz/job/289,2025-06-01T10:00:00
+seed,Mobile Developer,Ucell,Toshkent,IT / Dasturlash,21960400.0,26539700.0,24250050.0,USD,"Flutter,Kotlin,Git",https://example.uz/job/290,2025-06-01T10:00:00
+seed,Mobile Developer,Billz,Farg'ona,IT / Dasturlash,,,,USD,"Flutter,Swift,Git",https://example.uz/job/291,2025-06-01T10:00:00
+seed,SEO Specialist,Alif Tech,Andijon,Marketing,5515400.0,11473550.0,8494475.0,USD,"SEO,Google Ads,Data Analysis",https://example.uz/job/292,2025-06-01T10:00:00
+seed,UI/UX Designer,IT Park Resident,Toshkent,Dizayn,,,,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/293,2025-06-01T10:00:00
+seed,Graphic Designer,EFFECT GROUP,Namangan,Dizayn,9247150.0,12447600.0,10847375.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/294,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Click,Samarqand,IT / Dasturlash,11385000.0,15610100.0,13497550.0,USD,"MySQL,Laravel,REST API,Git",https://example.uz/job/295,2025-06-01T10:00:00
+seed,DevOps Engineer,Najot Ta'lim,Toshkent,IT / Dasturlash,28449850.0,32561100.0,30505475.0,USD,"Docker,Git,Kubernetes,Python",https://example.uz/job/296,2025-06-01T10:00:00
+seed,Buxgalter,Beeline,Toshkent,Buxgalteriya / Moliya,6084650.0,13586100.0,9835375.0,USD,"Excel,1C Accounting,1C",https://example.uz/job/297,2025-06-01T10:00:00
+seed,SEO Specialist,Beeline,Toshkent,Marketing,8058050.0,14610750.0,11334400.0,USD,"Data Analysis,Google Ads,SEO",https://example.uz/job/298,2025-06-01T10:00:00
+seed,Marketing Manager,Hamkorbank,Qarshi,Marketing,7020750.0,14446300.0,10733525.0,USD,"SEO,Google Ads,SMM",https://example.uz/job/299,2025-06-01T10:00:00
+seed,QA Engineer,IT Park Resident,Qarshi,IT / Dasturlash,8665250.0,14028850.0,11347050.0,USD,"Python,REST API,SQL,Git",https://example.uz/job/300,2025-06-01T10:00:00
+seed,UI/UX Designer,Billz,Samarqand,Dizayn,6970150.0,11132000.0,9051075.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/301,2025-06-01T10:00:00
+seed,Project Manager,Billz,Buxoro,IT / Dasturlash,29891950.0,34623050.0,32257500.0,USD,"Excel,English,Project Management,Communication",https://example.uz/job/302,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Beeline,Samarqand,IT / Dasturlash,7463500.0,12371700.0,9917600.0,USD,"Laravel,MySQL,PHP",https://example.uz/job/303,2025-06-01T10:00:00
+seed,SEO Specialist,Davr Bank,Toshkent,Marketing,11030800.0,17128100.0,14079450.0,USD,"SEO,Data Analysis,Google Ads",https://example.uz/job/304,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Davr Bank,Toshkent,Ta'lim,8184550.0,13257200.0,10720875.0,USD,"Communication,English,Python",https://example.uz/job/305,2025-06-01T10:00:00
+seed,DevOps Engineer,Payme,Toshkent,IT / Dasturlash,15825150.0,17836500.0,16830825.0,USD,"Docker,Git,PostgreSQL,Kubernetes",https://example.uz/job/306,2025-06-01T10:00:00
+seed,Marketing Manager,Hamkorbank,Qarshi,Marketing,8842350.0,12940950.0,10891650.0,USD,"Google Ads,SEO,SMM,Project Management",https://example.uz/job/307,2025-06-01T10:00:00
+seed,SEO Specialist,Najot Ta'lim,Farg'ona,Marketing,,,,USD,"Google Ads,SEO,Data Analysis",https://example.uz/job/308,2025-06-01T10:00:00
+seed,Mobile Developer,Hamkorbank,Buxoro,IT / Dasturlash,18633450.0,26096950.0,22365200.0,USD,"Kotlin,REST API,Swift,Flutter,Git",https://example.uz/job/309,2025-06-01T10:00:00
+seed,UI/UX Designer,EPAM Uzbekistan,Qarshi,Dizayn,16255250.0,20075550.0,18165400.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/310,2025-06-01T10:00:00
+seed,QA Engineer,MyTaxi,Toshkent,IT / Dasturlash,,,,USD,"REST API,Git,SQL,Python",https://example.uz/job/311,2025-06-01T10:00:00
+seed,Mobile Developer,EFFECT GROUP,Toshkent,IT / Dasturlash,,,,USD,"Kotlin,Swift,REST API,Flutter,Git",https://example.uz/job/312,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Artel,Toshkent,IT / Dasturlash,36368750.0,41631150.0,38999950.0,USD,"Communication,Git,English,Project Management",https://example.uz/job/313,2025-06-01T10:00:00
+seed,SMM Manager,Click,Farg'ona,Marketing,,,,USD,"Targeting,Communication,SMM",https://example.uz/job/314,2025-06-01T10:00:00
+seed,Data Analyst,EFFECT GROUP,Qarshi,Boshqa,17279900.0,19746650.0,18513275.0,USD,"Python,Power BI,Data Analysis,SQL",https://example.uz/job/315,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Hamkorbank,Toshkent,Ta'lim,4996750.0,8298400.0,6647575.0,USD,"English,Python,Communication",https://example.uz/job/316,2025-06-01T10:00:00
+seed,Frontend Developer,EFFECT GROUP,Samarqand,IT / Dasturlash,19417750.0,24907850.0,22162800.0,USD,"JavaScript,Vue,React,Figma,Git",https://example.uz/job/317,2025-06-01T10:00:00
+seed,Buxgalter,Workly,Toshkent,Buxgalteriya / Moliya,,,,USD,"Excel,1C Accounting,1C",https://example.uz/job/318,2025-06-01T10:00:00
+seed,Python Developer,Hamkorbank,Nukus,IT / Dasturlash,11941600.0,18253950.0,15097775.0,USD,"PostgreSQL,Python,SQL,Django",https://example.uz/job/319,2025-06-01T10:00:00
+seed,Project Manager,Hamkorbank,Buxoro,IT / Dasturlash,28449850.0,29980500.0,29215175.0,USD,"Project Management,Communication,English",https://example.uz/job/320,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Anorbank,Termiz,Ta'lim,3997400.0,8171900.0,6084650.0,USD,"Communication,Python,English",https://example.uz/job/321,2025-06-01T10:00:00
+seed,Marketing Manager,Workly,Farg'ona,Marketing,,,,USD,"Project Management,SMM,Google Ads",https://example.uz/job/322,2025-06-01T10:00:00
+seed,Marketing Manager,PDP Academy,Qarshi,Marketing,7855650.0,12801800.0,10328725.0,USD,"SEO,Google Ads,SMM,Project Management",https://example.uz/job/323,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Workly,Toshkent,Ta'lim,5679850.0,8817050.0,7248450.0,USD,"English,Python,Communication",https://example.uz/job/324,2025-06-01T10:00:00
+seed,Graphic Designer,Payme,Namangan,Dizayn,12283150.0,14357750.0,13320450.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/325,2025-06-01T10:00:00
+seed,UI/UX Designer,Payme,Toshkent,Dizayn,15230600.0,19658100.0,17444350.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/326,2025-06-01T10:00:00
+seed,Graphic Designer,Davr Bank,Nukus,Dizayn,4996750.0,8867650.0,6932200.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/327,2025-06-01T10:00:00
+seed,Graphic Designer,Hamkorbank,Farg'ona,Dizayn,4996750.0,10992850.0,7994800.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/328,2025-06-01T10:00:00
+seed,Marketing Manager,Najot Ta'lim,Buxoro,Marketing,19139450.0,22137500.0,20638475.0,USD,"Project Management,SMM,SEO",https://example.uz/job/329,2025-06-01T10:00:00
+seed,SMM Manager,Click,Farg'ona,Marketing,4414850.0,5970800.0,5192825.0,USD,"Targeting,Photoshop,Communication,SMM",https://example.uz/job/330,2025-06-01T10:00:00
+seed,Call Center Operator,Payme,Toshkent,Mijozlar bilan ishlash,5300350.0,7868300.0,6584325.0,USD,"Communication,English,Russian",https://example.uz/job/331,2025-06-01T10:00:00
+seed,SMM Manager,Artel,Farg'ona,Marketing,8602000.0,14168000.0,11385000.0,USD,"Photoshop,SMM,Targeting",https://example.uz/job/332,2025-06-01T10:00:00
+seed,Frontend Developer,EFFECT GROUP,Toshkent,IT / Dasturlash,,,,USD,"Figma,TypeScript,React,Vue,JavaScript,Git",https://example.uz/job/333,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Najot Ta'lim,Qarshi,IT / Dasturlash,6565350.0,7880950.0,7223150.0,USD,"REST API,Laravel,MySQL",https://example.uz/job/334,2025-06-01T10:00:00
+seed,Mobile Developer,Click,Buxoro,IT / Dasturlash,26514400.0,32991200.0,29752800.0,USD,"Kotlin,Git,Flutter,Swift",https://example.uz/job/335,2025-06-01T10:00:00
+seed,Mobile Developer,Payme,Toshkent,IT / Dasturlash,27096300.0,34015850.0,30556075.0,USD,"Swift,REST API,Flutter,Kotlin",https://example.uz/job/336,2025-06-01T10:00:00
+seed,DevOps Engineer,UZTELECOM,Farg'ona,IT / Dasturlash,34180300.0,37709650.0,35944975.0,USD,"PostgreSQL,Docker,Python",https://example.uz/job/337,2025-06-01T10:00:00
+seed,DevOps Engineer,Click,Toshkent,IT / Dasturlash,18633450.0,24768700.0,21701075.0,USD,"PostgreSQL,Git,Docker,Python",https://example.uz/job/338,2025-06-01T10:00:00
+seed,Sales Manager,Alif Tech,Toshkent,Sotuv / Savdo,4882900.0,7754450.0,6318675.0,USD,"Excel,Communication,Sales,Russian",https://example.uz/job/339,2025-06-01T10:00:00
+seed,SMM Manager,Uzum Tech,Farg'ona,Marketing,7615300.0,13054800.0,10335050.0,USD,"Photoshop,SMM,Communication",https://example.uz/job/340,2025-06-01T10:00:00
+seed,UI/UX Designer,EPAM Uzbekistan,Toshkent,Dizayn,6894250.0,11574750.0,9234500.0,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/341,2025-06-01T10:00:00
+seed,Marketing Manager,EFFECT GROUP,Toshkent,Marketing,10790450.0,16988950.0,13889700.0,USD,"SEO,Project Management,Google Ads,SMM",https://example.uz/job/342,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Uzum Tech,Toshkent,IT / Dasturlash,7349650.0,14585450.0,10967550.0,USD,"REST API,PHP,Git",https://example.uz/job/343,2025-06-01T10:00:00
+seed,Sales Manager,Payme,Toshkent,Sotuv / Savdo,10752500.0,16002250.0,13377375.0,USD,"Excel,Communication,Russian,Sales",https://example.uz/job/344,2025-06-01T10:00:00
+seed,Graphic Designer,Najot Ta'lim,Buxoro,Dizayn,5806350.0,10537450.0,8171900.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/345,2025-06-01T10:00:00
+seed,Sales Manager,Uzum Tech,Termiz,Sotuv / Savdo,14749900.0,17558200.0,16154050.0,USD,"Russian,Excel,Communication",https://example.uz/job/346,2025-06-01T10:00:00
+seed,UI/UX Designer,Artel,Toshkent,Dizayn,6476800.0,9740500.0,8108650.0,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/347,2025-06-01T10:00:00
+seed,Mobile Developer,Davr Bank,Andijon,IT / Dasturlash,16571500.0,21214050.0,18892775.0,USD,"Kotlin,Flutter,Git",https://example.uz/job/348,2025-06-01T10:00:00
+seed,Graphic Designer,EPAM Uzbekistan,Toshkent,Dizayn,5313000.0,11562100.0,8437550.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/349,2025-06-01T10:00:00
+seed,SEO Specialist,MyTaxi,Jizzax,Marketing,11891000.0,17216650.0,14553825.0,USD,"Google Ads,SEO,Data Analysis",https://example.uz/job/350,2025-06-01T10:00:00
+seed,Project Manager,Click,Samarqand,IT / Dasturlash,15458300.0,21720050.0,18589175.0,USD,"English,Project Management,Communication,Excel",https://example.uz/job/351,2025-06-01T10:00:00
+seed,Mobile Developer,Uzum Tech,Nukus,IT / Dasturlash,7906250.0,10752500.0,9329375.0,USD,"REST API,Flutter,Git",https://example.uz/job/352,2025-06-01T10:00:00
+seed,Project Manager,Ucell,Toshkent,IT / Dasturlash,27349300.0,33408650.0,30378975.0,USD,"Excel,Project Management,English,Communication",https://example.uz/job/353,2025-06-01T10:00:00
+seed,UI/UX Designer,PDP Academy,Termiz,Dizayn,7071350.0,12030150.0,9550750.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/354,2025-06-01T10:00:00
+seed,Mobile Developer,Hamkorbank,Toshkent,IT / Dasturlash,,,,USD,"Flutter,Kotlin,REST API,Swift,Git",https://example.uz/job/355,2025-06-01T10:00:00
+seed,SMM Manager,IT Park Resident,Termiz,Marketing,7564700.0,12472900.0,10018800.0,USD,"Photoshop,SMM,Targeting,Communication",https://example.uz/job/356,2025-06-01T10:00:00
+seed,UI/UX Designer,TBC Bank UZ,Toshkent,Dizayn,19215350.0,25401200.0,22308275.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/357,2025-06-01T10:00:00
+seed,DevOps Engineer,Najot Ta'lim,Toshkent,IT / Dasturlash,11878350.0,19291250.0,15584800.0,USD,"Git,Docker,PostgreSQL",https://example.uz/job/358,2025-06-01T10:00:00
+seed,Python Developer,Payme,Toshkent,IT / Dasturlash,9133300.0,16685350.0,12909325.0,USD,"SQL,Docker,PostgreSQL,Python,Git,REST API",https://example.uz/job/359,2025-06-01T10:00:00
+seed,Graphic Designer,MyTaxi,Namangan,Dizayn,8614650.0,12839750.0,10727200.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/360,2025-06-01T10:00:00
+seed,Mobile Developer,IT Park Resident,Toshkent,IT / Dasturlash,10967550.0,13763200.0,12365375.0,USD,"Kotlin,Git,Flutter,Swift,REST API",https://example.uz/job/361,2025-06-01T10:00:00
+seed,Graphic Designer,UZTELECOM,Samarqand,Dizayn,6818350.0,8564050.0,7691200.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/362,2025-06-01T10:00:00
+seed,DevOps Engineer,Alif Tech,Toshkent,IT / Dasturlash,32447250.0,34483900.0,33465575.0,USD,"Docker,Kubernetes,PostgreSQL,Python,Git",https://example.uz/job/363,2025-06-01T10:00:00
+seed,Marketing Manager,Artel,Toshkent,Marketing,9424250.0,11271150.0,10347700.0,USD,"Project Management,SEO,Google Ads",https://example.uz/job/364,2025-06-01T10:00:00
+seed,SMM Manager,TBC Bank UZ,Samarqand,Marketing,,,,USD,"Targeting,Communication,SMM",https://example.uz/job/365,2025-06-01T10:00:00
+seed,Marketing Manager,Beeline,Toshkent,Marketing,10828400.0,12283150.0,11555775.0,USD,"SMM,Google Ads,SEO,Project Management",https://example.uz/job/366,2025-06-01T10:00:00
+seed,Call Center Operator,EPAM Uzbekistan,Namangan,Mijozlar bilan ishlash,3428150.0,5477450.0,4452800.0,USD,"Communication,Russian,English",https://example.uz/job/367,2025-06-01T10:00:00
+seed,Frontend Developer,Workly,Toshkent,IT / Dasturlash,23023000.0,24831950.0,23927475.0,USD,"React,Figma,Vue,Git",https://example.uz/job/368,2025-06-01T10:00:00
+seed,Graphic Designer,Payme,Nukus,Dizayn,9538100.0,16040200.0,12789150.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/369,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Workly,Samarqand,IT / Dasturlash,,,,USD,"PHP,REST API,Laravel,Git",https://example.uz/job/370,2025-06-01T10:00:00
+seed,Buxgalter,UZTELECOM,Namangan,Buxgalteriya / Moliya,6021400.0,9576050.0,7798725.0,USD,"Excel,1C,1C Accounting",https://example.uz/job/371,2025-06-01T10:00:00
+seed,Data Analyst,IT Park Resident,Namangan,Boshqa,22301950.0,25148200.0,23725075.0,USD,"Excel,Power BI,SQL,Data Analysis",https://example.uz/job/372,2025-06-01T10:00:00
+seed,Project Manager,Davr Bank,Andijon,IT / Dasturlash,19708700.0,22264000.0,20986350.0,USD,"Excel,Project Management,English,Communication",https://example.uz/job/373,2025-06-01T10:00:00
+seed,UI/UX Designer,Workly,Toshkent,Dizayn,17608800.0,21100200.0,19354500.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/374,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Anorbank,Toshkent,IT / Dasturlash,23997050.0,25451800.0,24724425.0,USD,"Communication,English,Project Management,Git",https://example.uz/job/375,2025-06-01T10:00:00
+seed,Frontend Developer,Uzum Tech,Andijon,IT / Dasturlash,13219250.0,17937700.0,15578475.0,USD,"Git,TypeScript,React,JavaScript,Figma,Vue",https://example.uz/job/376,2025-06-01T10:00:00
+seed,UI/UX Designer,Najot Ta'lim,Toshkent,Dizayn,,,,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/377,2025-06-01T10:00:00
+seed,Marketing Manager,EFFECT GROUP,Toshkent,Marketing,11195250.0,17874450.0,14534850.0,USD,"Google Ads,Project Management,SMM",https://example.uz/job/378,2025-06-01T10:00:00
+seed,O'qituvchi (IT),TBC Bank UZ,Buxoro,Ta'lim,,,,USD,"Python,Communication,English",https://example.uz/job/379,2025-06-01T10:00:00
+seed,UI/UX Designer,Payme,Namangan,Dizayn,10271800.0,16748600.0,13510200.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/380,2025-06-01T10:00:00
+seed,SEO Specialist,Payme,Toshkent,Marketing,,,,USD,"Google Ads,SEO,Data Analysis",https://example.uz/job/381,2025-06-01T10:00:00
+seed,Mobile Developer,Artel,Toshkent,IT / Dasturlash,15939000.0,18076850.0,17007925.0,USD,"Swift,Flutter,Kotlin,REST API,Git",https://example.uz/job/382,2025-06-01T10:00:00
+seed,Buxgalter,Billz,Toshkent,Buxgalteriya / Moliya,11068750.0,16824500.0,13946625.0,USD,"1C Accounting,Excel,1C",https://example.uz/job/383,2025-06-01T10:00:00
+seed,Marketing Manager,Artel,Toshkent,Marketing,13952950.0,16040200.0,14996575.0,USD,"SEO,Project Management,Google Ads",https://example.uz/job/384,2025-06-01T10:00:00
+seed,Python Developer,EFFECT GROUP,Toshkent,IT / Dasturlash,10284450.0,17608800.0,13946625.0,USD,"Git,REST API,Python,Django,PostgreSQL,SQL,Docker",https://example.uz/job/385,2025-06-01T10:00:00
+seed,DevOps Engineer,MyTaxi,Toshkent,IT / Dasturlash,,,,USD,"Docker,Kubernetes,Git,Python",https://example.uz/job/386,2025-06-01T10:00:00
+seed,SEO Specialist,MyTaxi,Toshkent,Marketing,,,,USD,"SEO,Google Ads,Data Analysis",https://example.uz/job/387,2025-06-01T10:00:00
+seed,Marketing Manager,Artel,Xiva,Marketing,17191350.0,24730750.0,20961050.0,USD,"SMM,Google Ads,Project Management,SEO",https://example.uz/job/388,2025-06-01T10:00:00
+seed,Buxgalter,EFFECT GROUP,Andijon,Buxgalteriya / Moliya,,,,USD,"Excel,1C Accounting,1C",https://example.uz/job/389,2025-06-01T10:00:00
+seed,UI/UX Designer,Click,Qarshi,Dizayn,13307800.0,16255250.0,14781525.0,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/390,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Billz,Samarqand,IT / Dasturlash,8728500.0,12181950.0,10455225.0,USD,"Laravel,Git,PHP,MySQL",https://example.uz/job/391,2025-06-01T10:00:00
+seed,Project Manager,Uzum Tech,Toshkent,IT / Dasturlash,20100850.0,22377850.0,21239350.0,USD,"Excel,English,Project Management",https://example.uz/job/392,2025-06-01T10:00:00
+seed,Mobile Developer,Click,Samarqand,IT / Dasturlash,15293850.0,18089500.0,16691675.0,USD,"Kotlin,REST API,Git,Swift",https://example.uz/job/393,2025-06-01T10:00:00
+seed,Frontend Developer,MyTaxi,Toshkent,IT / Dasturlash,,,,USD,"Git,Figma,Vue,JavaScript,TypeScript,React",https://example.uz/job/394,2025-06-01T10:00:00
+seed,SMM Manager,IT Park Resident,Toshkent,Marketing,,,,USD,"Targeting,SMM,Photoshop,Communication",https://example.uz/job/395,2025-06-01T10:00:00
+seed,Backend Developer (PHP),MyTaxi,Toshkent,IT / Dasturlash,23440450.0,26413200.0,24926825.0,USD,"PHP,MySQL,Laravel,Git",https://example.uz/job/396,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Anorbank,Samarqand,Ta'lim,6679200.0,8222500.0,7450850.0,USD,"Python,Communication,English",https://example.uz/job/397,2025-06-01T10:00:00
+seed,Call Center Operator,Click,Andijon,Mijozlar bilan ishlash,3504050.0,9639300.0,6571675.0,USD,"Russian,Communication,English",https://example.uz/job/398,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Alif Tech,Toshkent,IT / Dasturlash,19860500.0,23832600.0,21846550.0,USD,"MySQL,Git,REST API,PHP,Laravel",https://example.uz/job/399,2025-06-01T10:00:00
+seed,Project Manager,Uzum Tech,Toshkent,IT / Dasturlash,30967200.0,36849450.0,33908325.0,USD,"Excel,Communication,Project Management",https://example.uz/job/400,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),UZTELECOM,Toshkent,IT / Dasturlash,21302600.0,28854650.0,25078625.0,USD,"Project Management,English,Communication",https://example.uz/job/401,2025-06-01T10:00:00
+seed,QA Engineer,Payme,Toshkent,IT / Dasturlash,16331150.0,18899100.0,17615125.0,USD,"SQL,Git,REST API",https://example.uz/job/402,2025-06-01T10:00:00
+seed,Graphic Designer,Najot Ta'lim,Qarshi,Dizayn,8930900.0,13763200.0,11347050.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/403,2025-06-01T10:00:00
+seed,Graphic Designer,Workly,Farg'ona,Dizayn,5705150.0,10638650.0,8171900.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/404,2025-06-01T10:00:00
+seed,Mobile Developer,Ucell,Toshkent,IT / Dasturlash,16495600.0,23440450.0,19968025.0,USD,"REST API,Flutter,Kotlin",https://example.uz/job/405,2025-06-01T10:00:00
+seed,Graphic Designer,Anorbank,Toshkent,Dizayn,,,,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/406,2025-06-01T10:00:00
+seed,Sales Manager,TBC Bank UZ,Toshkent,Sotuv / Savdo,8083350.0,13813800.0,10948575.0,USD,"Excel,Sales,Communication",https://example.uz/job/407,2025-06-01T10:00:00
+seed,Frontend Developer,Click,Andijon,IT / Dasturlash,19050900.0,25869250.0,22460075.0,USD,"TypeScript,Figma,JavaScript,React,Git,Vue",https://example.uz/job/408,2025-06-01T10:00:00
+seed,UI/UX Designer,MyTaxi,Toshkent,Dizayn,15850450.0,21024300.0,18437375.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/409,2025-06-01T10:00:00
+seed,QA Engineer,Artel,Farg'ona,IT / Dasturlash,18405750.0,24794000.0,21599875.0,USD,"Git,REST API,Python,SQL",https://example.uz/job/410,2025-06-01T10:00:00
+seed,Backend Developer (PHP),UZTELECOM,Namangan,IT / Dasturlash,,,,USD,"REST API,Git,PHP,MySQL",https://example.uz/job/411,2025-06-01T10:00:00
+seed,Frontend Developer,Hamkorbank,Andijon,IT / Dasturlash,13421650.0,17064850.0,15243250.0,USD,"JavaScript,Vue,Figma,React",https://example.uz/job/412,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Artel,Toshkent,IT / Dasturlash,43427450.0,47576650.0,45502050.0,USD,"Project Management,Git,Communication,English",https://example.uz/job/413,2025-06-01T10:00:00
+seed,Project Manager,Artel,Toshkent,IT / Dasturlash,18861150.0,20442400.0,19651775.0,USD,"English,Project Management,Communication,Excel",https://example.uz/job/414,2025-06-01T10:00:00
+seed,QA Engineer,EPAM Uzbekistan,Toshkent,IT / Dasturlash,15660700.0,20240000.0,17950350.0,USD,"Git,Python,SQL",https://example.uz/job/415,2025-06-01T10:00:00
+seed,Python Developer,Anorbank,Toshkent,IT / Dasturlash,15496250.0,21365850.0,18431050.0,USD,"Django,Docker,SQL,Python,Git,REST API",https://example.uz/job/416,2025-06-01T10:00:00
+seed,Buxgalter,IT Park Resident,Toshkent,Buxgalteriya / Moliya,,,,USD,"Excel,1C Accounting,1C",https://example.uz/job/417,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),MyTaxi,Buxoro,IT / Dasturlash,18241300.0,22618200.0,20429750.0,USD,"Project Management,Communication,English,Git",https://example.uz/job/418,2025-06-01T10:00:00
+seed,SEO Specialist,IT Park Resident,Toshkent,Marketing,13636700.0,21062250.0,17349475.0,USD,"Data Analysis,Google Ads,SEO",https://example.uz/job/419,2025-06-01T10:00:00
+seed,QA Engineer,EPAM Uzbekistan,Toshkent,IT / Dasturlash,8677900.0,14610750.0,11644325.0,USD,"Git,SQL,REST API",https://example.uz/job/420,2025-06-01T10:00:00
+seed,Project Manager,Workly,Samarqand,IT / Dasturlash,23959100.0,29803400.0,26881250.0,USD,"English,Communication,Excel,Project Management",https://example.uz/job/421,2025-06-01T10:00:00
+seed,QA Engineer,Alif Tech,Toshkent,IT / Dasturlash,9462200.0,16166700.0,12814450.0,USD,"Git,Python,REST API,SQL",https://example.uz/job/422,2025-06-01T10:00:00
+seed,Data Analyst,Artel,Andijon,Boshqa,20796600.0,26995100.0,23895850.0,USD,"SQL,Power BI,Data Analysis,Python",https://example.uz/job/423,2025-06-01T10:00:00
+seed,SEO Specialist,Najot Ta'lim,Toshkent,Marketing,8399600.0,12384350.0,10391975.0,USD,"SEO,Google Ads,Data Analysis",https://example.uz/job/424,2025-06-01T10:00:00
+seed,Marketing Manager,Workly,Toshkent,Marketing,,,,USD,"Google Ads,SEO,SMM,Project Management",https://example.uz/job/425,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Payme,Andijon,IT / Dasturlash,17026900.0,18633450.0,17830175.0,USD,"Laravel,PHP,MySQL,REST API",https://example.uz/job/426,2025-06-01T10:00:00
+seed,DevOps Engineer,Najot Ta'lim,Toshkent,IT / Dasturlash,35091100.0,37279550.0,36185325.0,USD,"Python,Git,PostgreSQL",https://example.uz/job/427,2025-06-01T10:00:00
+seed,Data Analyst,Uzum Tech,Namangan,Boshqa,14433650.0,19797250.0,17115450.0,USD,"Power BI,Excel,Data Analysis",https://example.uz/job/428,2025-06-01T10:00:00
+seed,Python Developer,Ucell,Farg'ona,IT / Dasturlash,,,,USD,"PostgreSQL,Django,Docker,REST API,Git,Python",https://example.uz/job/429,2025-06-01T10:00:00
+seed,Buxgalter,Alif Tech,Toshkent,Buxgalteriya / Moliya,,,,USD,"Excel,1C Accounting,1C",https://example.uz/job/430,2025-06-01T10:00:00
+seed,QA Engineer,PDP Academy,Toshkent,IT / Dasturlash,11498850.0,14218600.0,12858725.0,USD,"SQL,Git,REST API,Python",https://example.uz/job/431,2025-06-01T10:00:00
+seed,SMM Manager,Uzum Tech,Toshkent,Marketing,,,,USD,"SMM,Targeting,Photoshop",https://example.uz/job/432,2025-06-01T10:00:00
+seed,SMM Manager,EFFECT GROUP,Xiva,Marketing,5528050.0,9006800.0,7267425.0,USD,"Communication,Photoshop,Targeting,SMM",https://example.uz/job/433,2025-06-01T10:00:00
+seed,Marketing Manager,Payme,Toshkent,Marketing,,,,USD,"SEO,Project Management,SMM",https://example.uz/job/434,2025-06-01T10:00:00
+seed,QA Engineer,Anorbank,Toshkent,IT / Dasturlash,6021400.0,9715200.0,7868300.0,USD,"Git,SQL,REST API",https://example.uz/job/435,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Click,Toshkent,Ta'lim,3921500.0,5490100.0,4705800.0,USD,"English,Python,Communication",https://example.uz/job/436,2025-06-01T10:00:00
+seed,Buxgalter,EPAM Uzbekistan,Buxoro,Buxgalteriya / Moliya,5768400.0,8361650.0,7065025.0,USD,"Excel,1C,1C Accounting",https://example.uz/job/437,2025-06-01T10:00:00
+seed,SMM Manager,Billz,Toshkent,Marketing,5148550.0,9715200.0,7431875.0,USD,"SMM,Photoshop,Targeting,Communication",https://example.uz/job/438,2025-06-01T10:00:00
+seed,Mobile Developer,Davr Bank,Farg'ona,IT / Dasturlash,27741450.0,30701550.0,29221500.0,USD,"Flutter,REST API,Kotlin,Git",https://example.uz/job/439,2025-06-01T10:00:00
+seed,QA Engineer,EFFECT GROUP,Andijon,IT / Dasturlash,10436250.0,16154050.0,13295150.0,USD,"REST API,Git,SQL,Python",https://example.uz/job/440,2025-06-01T10:00:00
+seed,SEO Specialist,EFFECT GROUP,Jizzax,Marketing,11853050.0,17444350.0,14648700.0,USD,"SEO,Data Analysis,Google Ads",https://example.uz/job/441,2025-06-01T10:00:00
+seed,DevOps Engineer,TBC Bank UZ,Samarqand,IT / Dasturlash,24642200.0,30069050.0,27355625.0,USD,"PostgreSQL,Docker,Python",https://example.uz/job/442,2025-06-01T10:00:00
+seed,Call Center Operator,Artel,Xiva,Mijozlar bilan ishlash,,,,USD,"Russian,English,Communication",https://example.uz/job/443,2025-06-01T10:00:00
+seed,Frontend Developer,Uzum Tech,Qarshi,IT / Dasturlash,,,,USD,"TypeScript,Figma,Vue,Git,JavaScript",https://example.uz/job/444,2025-06-01T10:00:00
+seed,Python Developer,Billz,Samarqand,IT / Dasturlash,18924400.0,26375250.0,22649825.0,USD,"Docker,SQL,Django,PostgreSQL",https://example.uz/job/445,2025-06-01T10:00:00
+seed,Graphic Designer,Beeline,Namangan,Dizayn,,,,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/446,2025-06-01T10:00:00
+seed,Call Center Operator,Payme,Toshkent,Mijozlar bilan ishlash,3605250.0,5591300.0,4598275.0,USD,"Russian,English,Communication",https://example.uz/job/447,2025-06-01T10:00:00
+seed,Frontend Developer,Beeline,Buxoro,IT / Dasturlash,11018150.0,16229950.0,13624050.0,USD,"JavaScript,Vue,Git,TypeScript",https://example.uz/job/448,2025-06-01T10:00:00
+seed,Marketing Manager,Ucell,Samarqand,Marketing,,,,USD,"SEO,Project Management,Google Ads",https://example.uz/job/449,2025-06-01T10:00:00
+seed,Call Center Operator,Davr Bank,Qarshi,Mijozlar bilan ishlash,,,,USD,"Communication,Russian,English",https://example.uz/job/450,2025-06-01T10:00:00
+seed,UI/UX Designer,PDP Academy,Namangan,Dizayn,11498850.0,15875750.0,13687300.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/451,2025-06-01T10:00:00
+seed,Sales Manager,EFFECT GROUP,Toshkent,Sotuv / Savdo,9867000.0,16647400.0,13257200.0,USD,"Sales,Excel,Russian",https://example.uz/job/452,2025-06-01T10:00:00
+seed,Data Analyst,Davr Bank,Toshkent,Boshqa,13522850.0,15104100.0,14313475.0,USD,"Power BI,Excel,SQL",https://example.uz/job/453,2025-06-01T10:00:00
+seed,UI/UX Designer,MyTaxi,Toshkent,Dizayn,19898450.0,24060300.0,21979375.0,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/454,2025-06-01T10:00:00
+seed,Project Manager,Ucell,Andijon,IT / Dasturlash,,,,USD,"English,Project Management,Communication,Excel",https://example.uz/job/455,2025-06-01T10:00:00
+seed,Frontend Developer,Hamkorbank,Farg'ona,IT / Dasturlash,20885150.0,23478400.0,22181775.0,USD,"JavaScript,Git,TypeScript",https://example.uz/job/456,2025-06-01T10:00:00
+seed,SEO Specialist,EFFECT GROUP,Samarqand,Marketing,12447600.0,17596150.0,15021875.0,USD,"SEO,Data Analysis,Google Ads",https://example.uz/job/457,2025-06-01T10:00:00
+seed,Marketing Manager,Davr Bank,Samarqand,Marketing,13877050.0,18684050.0,16280550.0,USD,"SMM,Project Management,Google Ads,SEO",https://example.uz/job/458,2025-06-01T10:00:00
+seed,Marketing Manager,Ucell,Toshkent,Marketing,,,,USD,"SMM,Project Management,SEO",https://example.uz/job/459,2025-06-01T10:00:00
+seed,Mobile Developer,Hamkorbank,Toshkent,IT / Dasturlash,17760600.0,20417100.0,19088850.0,USD,"REST API,Kotlin,Flutter,Swift",https://example.uz/job/460,2025-06-01T10:00:00
+seed,QA Engineer,Workly,Toshkent,IT / Dasturlash,16723300.0,20948400.0,18835850.0,USD,"SQL,Git,REST API,Python",https://example.uz/job/461,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Workly,Toshkent,IT / Dasturlash,35065800.0,41757650.0,38411725.0,USD,"Communication,Project Management,Git",https://example.uz/job/462,2025-06-01T10:00:00
+seed,Project Manager,Billz,Toshkent,IT / Dasturlash,,,,USD,"Communication,English,Project Management",https://example.uz/job/463,2025-06-01T10:00:00
+seed,SEO Specialist,IT Park Resident,Samarqand,Marketing,8867650.0,16407050.0,12637350.0,USD,"Google Ads,SEO,Data Analysis",https://example.uz/job/464,2025-06-01T10:00:00
+seed,Call Center Operator,Najot Ta'lim,Toshkent,Mijozlar bilan ishlash,6072000.0,12903000.0,9487500.0,USD,"Communication,Russian,English",https://example.uz/job/465,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Payme,Toshkent,Ta'lim,9753150.0,15369750.0,12561450.0,USD,"Python,English,Communication",https://example.uz/job/466,2025-06-01T10:00:00
+seed,Data Analyst,Ucell,Andijon,Boshqa,21416450.0,26375250.0,23895850.0,USD,"Data Analysis,Excel,Power BI,SQL,Python",https://example.uz/job/467,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Payme,Namangan,Ta'lim,,,,USD,"Communication,Python,English",https://example.uz/job/468,2025-06-01T10:00:00
+seed,Frontend Developer,Payme,Toshkent,IT / Dasturlash,24022350.0,26906550.0,25464450.0,USD,"React,TypeScript,Figma",https://example.uz/job/469,2025-06-01T10:00:00
+seed,Frontend Developer,Alif Tech,Toshkent,IT / Dasturlash,,,,USD,"React,Git,JavaScript,Figma,TypeScript",https://example.uz/job/470,2025-06-01T10:00:00
+seed,UI/UX Designer,Najot Ta'lim,Samarqand,Dizayn,15091450.0,19050900.0,17071175.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/471,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Hamkorbank,Toshkent,Ta'lim,8842350.0,15673350.0,12257850.0,USD,"Python,Communication,English",https://example.uz/job/472,2025-06-01T10:00:00
+seed,UI/UX Designer,MyTaxi,Toshkent,Dizayn,9651950.0,15331800.0,12491875.0,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/473,2025-06-01T10:00:00
+seed,Data Analyst,Anorbank,Toshkent,Boshqa,,,,USD,"Data Analysis,SQL,Python",https://example.uz/job/474,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Hamkorbank,Qarshi,Ta'lim,,,,USD,"Python,English,Communication",https://example.uz/job/475,2025-06-01T10:00:00
+seed,DevOps Engineer,Billz,Samarqand,IT / Dasturlash,,,,USD,"Kubernetes,Python,Git",https://example.uz/job/476,2025-06-01T10:00:00
+seed,SMM Manager,Davr Bank,Andijon,Marketing,10537450.0,12232550.0,11385000.0,USD,"Photoshop,SMM,Targeting,Communication",https://example.uz/job/477,2025-06-01T10:00:00
+seed,Data Analyst,UZTELECOM,Buxoro,Boshqa,,,,USD,"Data Analysis,Power BI,SQL,Python",https://example.uz/job/478,2025-06-01T10:00:00
+seed,SEO Specialist,EFFECT GROUP,Farg'ona,Marketing,12434950.0,17128100.0,14781525.0,USD,"Google Ads,Data Analysis,SEO",https://example.uz/job/479,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Billz,Toshkent,Ta'lim,,,,USD,"Python,Communication,English",https://example.uz/job/480,2025-06-01T10:00:00
+seed,UI/UX Designer,Anorbank,Toshkent,Dizayn,7994800.0,11751850.0,9873325.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/481,2025-06-01T10:00:00
+seed,O'qituvchi (IT),UZTELECOM,Toshkent,Ta'lim,5705150.0,12776500.0,9240825.0,USD,"Python,Communication,English",https://example.uz/job/482,2025-06-01T10:00:00
+seed,SEO Specialist,UZTELECOM,Namangan,Marketing,7147250.0,12751200.0,9949225.0,USD,"SEO,Data Analysis,Google Ads",https://example.uz/job/483,2025-06-01T10:00:00
+seed,Buxgalter,Hamkorbank,Buxoro,Buxgalteriya / Moliya,5781050.0,7197850.0,6489450.0,USD,"1C,Excel,1C Accounting",https://example.uz/job/484,2025-06-01T10:00:00
+seed,SEO Specialist,Anorbank,Xiva,Marketing,,,,USD,"SEO,Data Analysis,Google Ads",https://example.uz/job/485,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Beeline,Toshkent,Ta'lim,6704500.0,12042800.0,9373650.0,USD,"English,Python,Communication",https://example.uz/job/486,2025-06-01T10:00:00
+seed,Buxgalter,Workly,Namangan,Buxgalteriya / Moliya,4604600.0,10765150.0,7684875.0,USD,"1C,Excel,1C Accounting",https://example.uz/job/487,2025-06-01T10:00:00
+seed,Frontend Developer,Billz,Samarqand,IT / Dasturlash,24085600.0,27298700.0,25692150.0,USD,"TypeScript,Git,JavaScript",https://example.uz/job/488,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Payme,Samarqand,IT / Dasturlash,20138800.0,22820600.0,21479700.0,USD,"Git,REST API,Laravel,PHP",https://example.uz/job/489,2025-06-01T10:00:00
+seed,Sales Manager,Click,Toshkent,Sotuv / Savdo,10980200.0,13156000.0,12068100.0,USD,"Communication,Excel,Russian,Sales",https://example.uz/job/490,2025-06-01T10:00:00
+seed,Frontend Developer,UZTELECOM,Toshkent,IT / Dasturlash,8526100.0,11764500.0,10145300.0,USD,"Git,Figma,Vue",https://example.uz/job/491,2025-06-01T10:00:00
+seed,Marketing Manager,TBC Bank UZ,Toshkent,Marketing,,,,USD,"Project Management,Google Ads,SMM",https://example.uz/job/492,2025-06-01T10:00:00
+seed,Graphic Designer,Alif Tech,Toshkent,Dizayn,10904300.0,15154700.0,13029500.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/493,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Najot Ta'lim,Toshkent,IT / Dasturlash,18937050.0,26362600.0,22649825.0,USD,"PHP,MySQL,REST API,Git",https://example.uz/job/494,2025-06-01T10:00:00
+seed,Marketing Manager,EFFECT GROUP,Andijon,Marketing,11334400.0,14648700.0,12991550.0,USD,"SEO,SMM,Project Management",https://example.uz/job/495,2025-06-01T10:00:00
+seed,Call Center Operator,Najot Ta'lim,Toshkent,Mijozlar bilan ishlash,4882900.0,11372350.0,8127625.0,USD,"English,Russian,Communication",https://example.uz/job/496,2025-06-01T10:00:00
+seed,Buxgalter,PDP Academy,Toshkent,Buxgalteriya / Moliya,9436900.0,12485550.0,10961225.0,USD,"1C,Excel,1C Accounting",https://example.uz/job/497,2025-06-01T10:00:00
+seed,DevOps Engineer,Click,Toshkent,IT / Dasturlash,36609100.0,41441400.0,39025250.0,USD,"Python,Git,Kubernetes,PostgreSQL,Docker",https://example.uz/job/498,2025-06-01T10:00:00
+seed,Data Analyst,MyTaxi,Toshkent,Boshqa,22554950.0,24313300.0,23434125.0,USD,"Data Analysis,SQL,Python,Power BI,Excel",https://example.uz/job/499,2025-06-01T10:00:00
+seed,Python Developer,Alif Tech,Samarqand,IT / Dasturlash,21669450.0,28715500.0,25192475.0,USD,"Docker,Python,REST API,Git,PostgreSQL,SQL,Django",https://example.uz/job/500,2025-06-01T10:00:00
+seed,Project Manager,IT Park Resident,Toshkent,IT / Dasturlash,24123550.0,30132300.0,27127925.0,USD,"English,Communication,Project Management",https://example.uz/job/501,2025-06-01T10:00:00
+seed,DevOps Engineer,Billz,Toshkent,IT / Dasturlash,23756700.0,30511800.0,27134250.0,USD,"PostgreSQL,Docker,Kubernetes,Python",https://example.uz/job/502,2025-06-01T10:00:00
+seed,Data Analyst,PDP Academy,Samarqand,Boshqa,18848500.0,26185500.0,22517000.0,USD,"Python,Power BI,SQL,Excel,Data Analysis",https://example.uz/job/503,2025-06-01T10:00:00
+seed,Frontend Developer,UZTELECOM,Toshkent,IT / Dasturlash,7425550.0,13016850.0,10221200.0,USD,"Vue,React,JavaScript,Git",https://example.uz/job/504,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Najot Ta'lim,Andijon,IT / Dasturlash,,,,USD,"Communication,English,Git,Project Management",https://example.uz/job/505,2025-06-01T10:00:00
+seed,Mobile Developer,Workly,Toshkent,IT / Dasturlash,17393750.0,21024300.0,19209025.0,USD,"REST API,Swift,Git,Kotlin,Flutter",https://example.uz/job/506,2025-06-01T10:00:00
+seed,Backend Developer (PHP),EFFECT GROUP,Toshkent,IT / Dasturlash,15255900.0,19670750.0,17463325.0,USD,"MySQL,Git,PHP,Laravel,REST API",https://example.uz/job/507,2025-06-01T10:00:00
+seed,Python Developer,Artel,Toshkent,IT / Dasturlash,,,,USD,"Django,Git,SQL,REST API,Python,Docker,PostgreSQL",https://example.uz/job/508,2025-06-01T10:00:00
+seed,Marketing Manager,EFFECT GROUP,Toshkent,Marketing,18797900.0,24427150.0,21612525.0,USD,"SEO,Project Management,Google Ads",https://example.uz/job/509,2025-06-01T10:00:00
+seed,Project Manager,Uzum Tech,Toshkent,IT / Dasturlash,,,,USD,"Communication,English,Excel",https://example.uz/job/510,2025-06-01T10:00:00
+seed,DevOps Engineer,Anorbank,Toshkent,IT / Dasturlash,,,,USD,"PostgreSQL,Kubernetes,Docker,Python,Git",https://example.uz/job/511,2025-06-01T10:00:00
+seed,Data Analyst,Billz,Farg'ona,Boshqa,,,,USD,"Power BI,SQL,Excel,Python,Data Analysis",https://example.uz/job/512,2025-06-01T10:00:00
+seed,Project Manager,Artel,Toshkent,IT / Dasturlash,30107000.0,36330800.0,33218900.0,USD,"Communication,Project Management,Excel,English",https://example.uz/job/513,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Beeline,Namangan,IT / Dasturlash,16204650.0,18949700.0,17577175.0,USD,"English,Git,Communication,Project Management",https://example.uz/job/514,2025-06-01T10:00:00
+seed,Sales Manager,Ucell,Buxoro,Sotuv / Savdo,10322400.0,16014900.0,13168650.0,USD,"Sales,Excel,Russian",https://example.uz/job/515,2025-06-01T10:00:00
+seed,DevOps Engineer,Payme,Toshkent,IT / Dasturlash,,,,USD,"Docker,Kubernetes,Git,PostgreSQL,Python",https://example.uz/job/516,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Davr Bank,Toshkent,Ta'lim,4073300.0,9854350.0,6963825.0,USD,"English,Communication,Python",https://example.uz/job/517,2025-06-01T10:00:00
+seed,Buxgalter,Ucell,Toshkent,Buxgalteriya / Moliya,11245850.0,13143350.0,12194600.0,USD,"Excel,1C Accounting,1C",https://example.uz/job/518,2025-06-01T10:00:00
+seed,DevOps Engineer,UZTELECOM,Samarqand,IT / Dasturlash,32548450.0,35470600.0,34009525.0,USD,"Git,Kubernetes,Docker,PostgreSQL",https://example.uz/job/519,2025-06-01T10:00:00
+seed,Python Developer,UZTELECOM,Jizzax,IT / Dasturlash,17305200.0,22807950.0,20056575.0,USD,"REST API,SQL,Python",https://example.uz/job/520,2025-06-01T10:00:00
+seed,SEO Specialist,Anorbank,Toshkent,Marketing,12004850.0,14901700.0,13453275.0,USD,"Google Ads,SEO,Data Analysis",https://example.uz/job/521,2025-06-01T10:00:00
+seed,O'qituvchi (IT),UZTELECOM,Andijon,Ta'lim,6362950.0,12510850.0,9436900.0,USD,"English,Communication,Python",https://example.uz/job/522,2025-06-01T10:00:00
+seed,Buxgalter,PDP Academy,Farg'ona,Buxgalteriya / Moliya,7767100.0,12763850.0,10265475.0,USD,"1C,Excel,1C Accounting",https://example.uz/job/523,2025-06-01T10:00:00
+seed,Sales Manager,Artel,Andijon,Sotuv / Savdo,12852400.0,20265300.0,16558850.0,USD,"Sales,Russian,Excel",https://example.uz/job/524,2025-06-01T10:00:00
+seed,Mobile Developer,Uzum Tech,Namangan,IT / Dasturlash,23491050.0,29259450.0,26375250.0,USD,"REST API,Git,Kotlin",https://example.uz/job/525,2025-06-01T10:00:00
+seed,Data Analyst,MyTaxi,Xiva,Boshqa,17596150.0,19430400.0,18513275.0,USD,"SQL,Data Analysis,Power BI,Python",https://example.uz/job/526,2025-06-01T10:00:00
+seed,Graphic Designer,Davr Bank,Toshkent,Dizayn,8981500.0,14218600.0,11600050.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/527,2025-06-01T10:00:00
+seed,SMM Manager,Davr Bank,Toshkent,Marketing,6400900.0,13168650.0,9784775.0,USD,"Targeting,Photoshop,Communication",https://example.uz/job/528,2025-06-01T10:00:00
+seed,SMM Manager,TBC Bank UZ,Toshkent,Marketing,4250400.0,7843000.0,6046700.0,USD,"SMM,Photoshop,Communication",https://example.uz/job/529,2025-06-01T10:00:00
+seed,Python Developer,UZTELECOM,Toshkent,IT / Dasturlash,18089500.0,23149500.0,20619500.0,USD,"Python,PostgreSQL,Git,Docker",https://example.uz/job/530,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Workly,Andijon,IT / Dasturlash,41618500.0,48803700.0,45211100.0,USD,"Project Management,Communication,English",https://example.uz/job/531,2025-06-01T10:00:00
+seed,Marketing Manager,Artel,Samarqand,Marketing,6438850.0,9386300.0,7912575.0,USD,"Google Ads,SMM,Project Management,SEO",https://example.uz/job/532,2025-06-01T10:00:00
+seed,Buxgalter,Davr Bank,Toshkent,Buxgalteriya / Moliya,5300350.0,11764500.0,8532425.0,USD,"1C Accounting,1C,Excel",https://example.uz/job/533,2025-06-01T10:00:00
+seed,Graphic Designer,Najot Ta'lim,Andijon,Dizayn,6944850.0,13105400.0,10025125.0,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/534,2025-06-01T10:00:00
+seed,Call Center Operator,MyTaxi,Farg'ona,Mijozlar bilan ishlash,,,,USD,"English,Communication,Russian",https://example.uz/job/535,2025-06-01T10:00:00
+seed,Sales Manager,EPAM Uzbekistan,Toshkent,Sotuv / Savdo,10474200.0,15205300.0,12839750.0,USD,"Communication,Excel,Russian",https://example.uz/job/536,2025-06-01T10:00:00
+seed,Graphic Designer,Alif Tech,Samarqand,Dizayn,8222500.0,9968200.0,9095350.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/537,2025-06-01T10:00:00
+seed,Data Analyst,UZTELECOM,Namangan,Boshqa,,,,USD,"Excel,Data Analysis,SQL,Python",https://example.uz/job/538,2025-06-01T10:00:00
+seed,Project Manager,UZTELECOM,Toshkent,IT / Dasturlash,14205950.0,16951000.0,15578475.0,USD,"Communication,English,Project Management",https://example.uz/job/539,2025-06-01T10:00:00
+seed,UI/UX Designer,EPAM Uzbekistan,Farg'ona,Dizayn,17811200.0,23048300.0,20429750.0,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/540,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Workly,Termiz,Ta'lim,9500150.0,16571500.0,13035825.0,USD,"Communication,English,Python",https://example.uz/job/541,2025-06-01T10:00:00
+seed,Graphic Designer,Workly,Toshkent,Dizayn,,,,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/542,2025-06-01T10:00:00
+seed,DevOps Engineer,PDP Academy,Toshkent,IT / Dasturlash,13067450.0,17583500.0,15325475.0,USD,"PostgreSQL,Git,Kubernetes",https://example.uz/job/543,2025-06-01T10:00:00
+seed,Sales Manager,UZTELECOM,Toshkent,Sotuv / Savdo,3896200.0,5237100.0,4566650.0,USD,"Excel,Sales,Communication",https://example.uz/job/544,2025-06-01T10:00:00
+seed,Sales Manager,Anorbank,Andijon,Sotuv / Savdo,,,,USD,"Russian,Communication,Excel",https://example.uz/job/545,2025-06-01T10:00:00
+seed,UI/UX Designer,Ucell,Xiva,Dizayn,,,,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/546,2025-06-01T10:00:00
+seed,QA Engineer,TBC Bank UZ,Toshkent,IT / Dasturlash,8450200.0,13434300.0,10942250.0,USD,"Python,Git,REST API,SQL",https://example.uz/job/547,2025-06-01T10:00:00
+seed,Mobile Developer,Payme,Namangan,IT / Dasturlash,,,,USD,"Swift,Kotlin,REST API,Git,Flutter",https://example.uz/job/548,2025-06-01T10:00:00
+seed,Project Manager,Davr Bank,Toshkent,IT / Dasturlash,,,,USD,"Communication,Excel,English",https://example.uz/job/549,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Beeline,Andijon,Ta'lim,7463500.0,9032100.0,8247800.0,USD,"Communication,English,Python",https://example.uz/job/550,2025-06-01T10:00:00
+seed,Mobile Developer,Najot Ta'lim,Samarqand,IT / Dasturlash,10082050.0,14256550.0,12169300.0,USD,"Kotlin,Flutter,Git,REST API,Swift",https://example.uz/job/551,2025-06-01T10:00:00
+seed,Graphic Designer,Click,Toshkent,Dizayn,,,,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/552,2025-06-01T10:00:00
+seed,Marketing Manager,Hamkorbank,Farg'ona,Marketing,19544250.0,23959100.0,21751675.0,USD,"SEO,Project Management,Google Ads",https://example.uz/job/553,2025-06-01T10:00:00
+seed,Backend Developer (PHP),Najot Ta'lim,Buxoro,IT / Dasturlash,22909150.0,29398600.0,26153875.0,USD,"REST API,MySQL,Laravel,PHP",https://example.uz/job/554,2025-06-01T10:00:00
+seed,Buxgalter,IT Park Resident,Samarqand,Buxgalteriya / Moliya,7855650.0,11169950.0,9512800.0,USD,"1C,1C Accounting,Excel",https://example.uz/job/555,2025-06-01T10:00:00
+seed,Graphic Designer,Hamkorbank,Toshkent,Dizayn,10537450.0,18051550.0,14294500.0,USD,"Figma,UI/UX,Photoshop",https://example.uz/job/556,2025-06-01T10:00:00
+seed,Buxgalter,MyTaxi,Jizzax,Buxgalteriya / Moliya,7046050.0,14395700.0,10720875.0,USD,"1C,1C Accounting,Excel",https://example.uz/job/557,2025-06-01T10:00:00
+seed,QA Engineer,EFFECT GROUP,Farg'ona,IT / Dasturlash,,,,USD,"REST API,SQL,Python",https://example.uz/job/558,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Billz,Toshkent,Ta'lim,,,,USD,"Python,Communication,English",https://example.uz/job/559,2025-06-01T10:00:00
+seed,DevOps Engineer,IT Park Resident,Toshkent,IT / Dasturlash,,,,USD,"Git,Python,Docker",https://example.uz/job/560,2025-06-01T10:00:00
+seed,Call Center Operator,PDP Academy,Toshkent,Mijozlar bilan ishlash,,,,USD,"Communication,English,Russian",https://example.uz/job/561,2025-06-01T10:00:00
+seed,SEO Specialist,Alif Tech,Toshkent,Marketing,,,,USD,"Google Ads,Data Analysis,SEO",https://example.uz/job/562,2025-06-01T10:00:00
+seed,Data Analyst,TBC Bank UZ,Toshkent,Boshqa,18797900.0,23554300.0,21176100.0,USD,"Data Analysis,Power BI,Excel,Python,SQL",https://example.uz/job/563,2025-06-01T10:00:00
+seed,Backend Developer (PHP),EPAM Uzbekistan,Buxoro,IT / Dasturlash,,,,USD,"MySQL,REST API,Laravel,Git",https://example.uz/job/564,2025-06-01T10:00:00
+seed,Python Developer,EPAM Uzbekistan,Buxoro,IT / Dasturlash,19949050.0,23149500.0,21549275.0,USD,"SQL,Django,PostgreSQL,REST API,Docker,Python,Git",https://example.uz/job/565,2025-06-01T10:00:00
+seed,Buxgalter,Alif Tech,Toshkent,Buxgalteriya / Moliya,6236450.0,10157950.0,8197200.0,USD,"1C Accounting,1C,Excel",https://example.uz/job/566,2025-06-01T10:00:00
+seed,Buxgalter,MyTaxi,Termiz,Buxgalteriya / Moliya,6641250.0,9601350.0,8121300.0,USD,"1C,1C Accounting,Excel",https://example.uz/job/567,2025-06-01T10:00:00
+seed,Buxgalter,Anorbank,Andijon,Buxgalteriya / Moliya,10676600.0,17178700.0,13927650.0,USD,"1C Accounting,Excel,1C",https://example.uz/job/568,2025-06-01T10:00:00
+seed,Buxgalter,Hamkorbank,Buxoro,Buxgalteriya / Moliya,9689900.0,14952300.0,12321100.0,USD,"1C,1C Accounting,Excel",https://example.uz/job/569,2025-06-01T10:00:00
+seed,Graphic Designer,Alif Tech,Namangan,Dizayn,,,,USD,"Photoshop,Figma,UI/UX",https://example.uz/job/570,2025-06-01T10:00:00
+seed,Python Developer,TBC Bank UZ,Toshkent,IT / Dasturlash,26425850.0,27741450.0,27083650.0,USD,"Python,PostgreSQL,Docker,Django",https://example.uz/job/571,2025-06-01T10:00:00
+seed,Backend Developer (PHP),EFFECT GROUP,Namangan,IT / Dasturlash,14395700.0,20746000.0,17570850.0,USD,"PHP,Git,REST API",https://example.uz/job/572,2025-06-01T10:00:00
+seed,Marketing Manager,Beeline,Termiz,Marketing,,,,USD,"SMM,SEO,Project Management,Google Ads",https://example.uz/job/573,2025-06-01T10:00:00
+seed,Backend Developer (PHP),TBC Bank UZ,Toshkent,IT / Dasturlash,9474850.0,17039550.0,13257200.0,USD,"Git,Laravel,PHP,REST API,MySQL",https://example.uz/job/574,2025-06-01T10:00:00
+seed,Sales Manager,Davr Bank,Farg'ona,Sotuv / Savdo,13775850.0,15648050.0,14711950.0,USD,"Communication,Russian,Sales,Excel",https://example.uz/job/575,2025-06-01T10:00:00
+seed,QA Engineer,Uzum Tech,Samarqand,IT / Dasturlash,,,,USD,"REST API,Python,Git,SQL",https://example.uz/job/576,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Uzum Tech,Toshkent,Ta'lim,,,,USD,"Communication,English,Python",https://example.uz/job/577,2025-06-01T10:00:00
+seed,QA Engineer,Anorbank,Toshkent,IT / Dasturlash,9386300.0,15787200.0,12586750.0,USD,"Git,Python,REST API",https://example.uz/job/578,2025-06-01T10:00:00
+seed,Mobile Developer,MyTaxi,Namangan,IT / Dasturlash,11600050.0,15268550.0,13434300.0,USD,"Kotlin,Flutter,Git,REST API",https://example.uz/job/579,2025-06-01T10:00:00
+seed,UI/UX Designer,PDP Academy,Toshkent,Dizayn,6603300.0,8247800.0,7425550.0,USD,"UI/UX,Figma,Photoshop",https://example.uz/job/580,2025-06-01T10:00:00
+seed,DevOps Engineer,Hamkorbank,Buxoro,IT / Dasturlash,29373300.0,35850100.0,32611700.0,USD,"PostgreSQL,Docker,Git,Kubernetes,Python",https://example.uz/job/581,2025-06-01T10:00:00
+seed,QA Engineer,Hamkorbank,Buxoro,IT / Dasturlash,6072000.0,10474200.0,8273100.0,USD,"REST API,Git,SQL",https://example.uz/job/582,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Najot Ta'lim,Toshkent,Ta'lim,7311700.0,10828400.0,9070050.0,USD,"English,Communication,Python",https://example.uz/job/583,2025-06-01T10:00:00
+seed,Call Center Operator,Anorbank,Qarshi,Mijozlar bilan ishlash,5439500.0,8614650.0,7027075.0,USD,"English,Communication,Russian",https://example.uz/job/584,2025-06-01T10:00:00
+seed,O'qituvchi (IT),Billz,Toshkent,Ta'lim,9512800.0,10891650.0,10202225.0,USD,"Communication,Python,English",https://example.uz/job/585,2025-06-01T10:00:00
+seed,Marketing Manager,Davr Bank,Toshkent,Marketing,16356450.0,18848500.0,17602475.0,USD,"Google Ads,Project Management,SMM",https://example.uz/job/586,2025-06-01T10:00:00
+seed,Project Manager,Davr Bank,Samarqand,IT / Dasturlash,11713900.0,13598750.0,12656325.0,USD,"English,Communication,Excel",https://example.uz/job/587,2025-06-01T10:00:00
+seed,Backend Developer (PHP),EFFECT GROUP,Toshkent,IT / Dasturlash,,,,USD,"Laravel,REST API,PHP",https://example.uz/job/588,2025-06-01T10:00:00
+seed,QA Engineer,Workly,Toshkent,IT / Dasturlash,18671400.0,23971750.0,21321575.0,USD,"SQL,Python,Git",https://example.uz/job/589,2025-06-01T10:00:00
+seed,Graphic Designer,UZTELECOM,Buxoro,Dizayn,,,,USD,"Figma,Photoshop,UI/UX",https://example.uz/job/590,2025-06-01T10:00:00
+seed,Project Manager,Ucell,Toshkent,IT / Dasturlash,28108300.0,35445300.0,31776800.0,USD,"Excel,English,Project Management",https://example.uz/job/591,2025-06-01T10:00:00
+seed,Marketing Manager,UZTELECOM,Toshkent,Marketing,14193300.0,15951650.0,15072475.0,USD,"Google Ads,Project Management,SMM",https://example.uz/job/592,2025-06-01T10:00:00
+seed,Loyiha rahbari (IT),Davr Bank,Farg'ona,IT / Dasturlash,22466400.0,24971100.0,23718750.0,USD,"Project Management,Git,Communication",https://example.uz/job/593,2025-06-01T10:00:00
+seed,UI/UX Designer,Hamkorbank,Toshkent,Dizayn,19987000.0,23566950.0,21776975.0,USD,"Photoshop,UI/UX,Figma",https://example.uz/job/594,2025-06-01T10:00:00
+seed,Buxgalter,Billz,Qarshi,Buxgalteriya / Moliya,5831650.0,10550100.0,8190875.0,USD,"1C,1C Accounting,Excel",https://example.uz/job/595,2025-06-01T10:00:00
+seed,Call Center Operator,Najot Ta'lim,Namangan,Mijozlar bilan ishlash,5313000.0,11916300.0,8614650.0,USD,"Russian,English,Communication",https://example.uz/job/596,2025-06-01T10:00:00
+seed,UI/UX Designer,Beeline,Toshkent,Dizayn,16647400.0,24123550.0,20385475.0,USD,"UI/UX,Photoshop,Figma",https://example.uz/job/597,2025-06-01T10:00:00
+seed,Python Developer,EPAM Uzbekistan,Toshkent,IT / Dasturlash,30650950.0,33864050.0,32257500.0,USD,"PostgreSQL,REST API,Python",https://example.uz/job/598,2025-06-01T10:00:00
+seed,SMM Manager,Alif Tech,Xiva,Marketing,7362300.0,14572800.0,10967550.0,USD,"Targeting,Communication,SMM",https://example.uz/job/599,2025-06-01T10:00:00

@@ -1,0 +1,194 @@
+{
+  "total_jobs": 600,
+  "sources": {
+    "seed": 600
+  },
+  "top_skills": [
+    {
+      "skill": "Communication",
+      "count": 180
+    },
+    {
+      "skill": "Git",
+      "count": 170
+    },
+    {
+      "skill": "Python",
+      "count": 126
+    },
+    {
+      "skill": "English",
+      "count": 124
+    },
+    {
+      "skill": "Photoshop",
+      "count": 106
+    },
+    {
+      "skill": "Excel",
+      "count": 105
+    },
+    {
+      "skill": "Figma",
+      "count": 104
+    },
+    {
+      "skill": "REST API",
+      "count": 94
+    },
+    {
+      "skill": "Project Management",
+      "count": 89
+    },
+    {
+      "skill": "UI/UX",
+      "count": 79
+    }
+  ],
+  "by_city": [
+    {
+      "city": "Toshkent",
+      "count": 306
+    },
+    {
+      "city": "Samarqand",
+      "count": 65
+    },
+    {
+      "city": "Andijon",
+      "count": 44
+    },
+    {
+      "city": "Farg'ona",
+      "count": 36
+    },
+    {
+      "city": "Namangan",
+      "count": 35
+    },
+    {
+      "city": "Buxoro",
+      "count": 34
+    },
+    {
+      "city": "Qarshi",
+      "count": 27
+    },
+    {
+      "city": "Jizzax",
+      "count": 15
+    },
+    {
+      "city": "Nukus",
+      "count": 14
+    },
+    {
+      "city": "Xiva",
+      "count": 12
+    },
+    {
+      "city": "Termiz",
+      "count": 12
+    }
+  ],
+  "by_category": [
+    {
+      "category": "IT / Dasturlash",
+      "count": 248
+    },
+    {
+      "category": "Marketing",
+      "count": 112
+    },
+    {
+      "category": "Dizayn",
+      "count": 79
+    },
+    {
+      "category": "Ta'lim",
+      "count": 39
+    },
+    {
+      "category": "Buxgalteriya / Moliya",
+      "count": 37
+    },
+    {
+      "category": "Mijozlar bilan ishlash",
+      "count": 31
+    },
+    {
+      "category": "Sotuv / Savdo",
+      "count": 29
+    },
+    {
+      "category": "Boshqa",
+      "count": 25
+    }
+  ],
+  "salary_stats": {
+    "count": 463,
+    "min": 3548325.0,
+    "max": 45584275.0,
+    "mean": 16108572.840172786,
+    "median": 13510200.0,
+    "with_salary_pct": 77.2
+  },
+  "salary_by_category": [
+    {
+      "category": "IT / Dasturlash",
+      "count": 190,
+      "mean_uzs": 21945053.55263158,
+      "min_uzs": 7223150.0,
+      "max_uzs": 45584275.0
+    },
+    {
+      "category": "Boshqa",
+      "count": 20,
+      "mean_uzs": 20562891.25,
+      "min_uzs": 14313475.0,
+      "max_uzs": 24768700.0
+    },
+    {
+      "category": "Dizayn",
+      "count": 63,
+      "mean_uzs": 13236417.857142856,
+      "min_uzs": 6571675.0,
+      "max_uzs": 22883850.0
+    },
+    {
+      "category": "Marketing",
+      "count": 83,
+      "mean_uzs": 12396618.975903615,
+      "min_uzs": 5192825.0,
+      "max_uzs": 21751675.0
+    },
+    {
+      "category": "Sotuv / Savdo",
+      "count": 22,
+      "mean_uzs": 11686587.5,
+      "min_uzs": 4566650.0,
+      "max_uzs": 16558850.0
+    },
+    {
+      "category": "Buxgalteriya / Moliya",
+      "count": 32,
+      "mean_uzs": 9935982.03125,
+      "min_uzs": 6489450.0,
+      "max_uzs": 13946625.0
+    },
+    {
+      "category": "Ta'lim",
+      "count": 30,
+      "mean_uzs": 9385035.0,
+      "min_uzs": 4705800.0,
+      "max_uzs": 13263525.0
+    },
+    {
+      "category": "Mijozlar bilan ishlash",
+      "count": 23,
+      "mean_uzs": 6870875.0,
+      "min_uzs": 3548325.0,
+      "max_uzs": 9487500.0
+    }
+  ]
+}

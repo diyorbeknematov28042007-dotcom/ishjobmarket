@@ -1,0 +1,16 @@
+# --- Asosiy (majburiy) ---
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+networkx>=3.1
+
+# --- Bonus: Web dashboard ---
+flask>=3.0.0
+
+# --- Bonus: ML trend bashorati ---
+numpy>=1.24.0
+
+# --- Bonus: Telegram bot ---
+# (ixtiyoriy — faqat botni ishlatsangiz kerak bo'ladi)
+python-telegram-bot>=20.0
