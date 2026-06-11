@@ -4,9 +4,12 @@ dashboard/app.py — Flask web interfeysi (interaktiv dashboard).
 REST API endpointlari ma'lumotni JSON sifatida beradi, frontend (Chart.js)
 ularni interaktiv grafiklarga aylantiradi. Shahar/kategoriya bo'yicha filtr bor.
 
-Ishga tushirish:
+Ishga tushirish (lokal):
     python -m dashboard.app
     Brauzerda: http://127.0.0.1:5000
+
+Deploy (Render):
+    gunicorn dashboard.app:app --bind 0.0.0.0:$PORT
 """
 from __future__ import annotations
 
@@ -71,6 +74,19 @@ def _filtered() -> pd.DataFrame:
 @app.route("/")
 def index():
     return render_template("index.html")
+
+
+@app.route("/health")
+def health():
+   
+    try:
+        store = storage.JobStore()
+        count = store.count()
+        store.close()
+        return jsonify({"status": "ok", "jobs": count}), 200
+    except Exception as exc:
+        logger.error("Health check xatosi: %s", exc)
+        return jsonify({"status": "error", "detail": str(exc)}), 503
 
 
 @app.route("/api/stats")
