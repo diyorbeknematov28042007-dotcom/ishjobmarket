@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: uzjobmarket-dashboard
+    runtime: python
+    plan: free
+    # rootDir: uzjobmarket          # <-- faqat fayllar papka ICHIDA bo'lsa oching
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn dashboard.app:app --bind 0.0.0.0:$PORT"
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
